@@ -5,7 +5,7 @@
 * Cristian Batista, UTK
 * David Dahlbom, UTK
 * Patrick Gunderson, Artist
-* Ying Wai Li, LANL
+* [Ying Wai Li](https://sites.google.com/site/yingwaili/), LANL
 * Cole Miles, Kodiak Robotics
 * Martin Mourigal, GATech
 * Matthew Wilson, LANL
