@@ -10,4 +10,8 @@
 * Martin Mourigal, GATech
 * Matthew Wilson, LANL
 
-If you have contributed to Sunny, please add your name!
+If you have contributed to Sunny, please add your name. All contributions are valued.
+
+## Project organization
+
+The first version of Sunny was developed by Cole Miles and Kipton Barros. David Dahlbom led the effort to integrate SU(N) spins. Matt Wilson developed Monte Carlo samplers and visualization tools. Many others have made important contributions too! The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
