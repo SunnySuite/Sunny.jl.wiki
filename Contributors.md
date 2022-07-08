@@ -1,4 +1,6 @@
-## Contributors to Sunny, alphabetical order:
+## Contributors to Sunny
+
+In alphabetical order:
 
 * [Kipton Barros](http://cnls.lan.gov/~kbarros), LANL
 * Xiaojian Bai, LSU
@@ -15,4 +17,4 @@ If you have contributed to Sunny, please add your name. All contributions are va
 
 ## Project organization
 
-The first version of Sunny was developed by Cole Miles and Kipton Barros. David Dahlbom led the effort to integrate SU(N) spins. Matt Wilson developed Monte Carlo samplers and visualization tools. Many others have made important contributions too! The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
+The first version of Sunny was developed by Cole Miles and Kipton Barros. David Dahlbom led the effort to integrate SU(N) spins. Matt Wilson developed Monte Carlo samplers and visualization tools. Xiaojian Bai did many tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
