@@ -13,7 +13,7 @@ In alphabetical order:
 * Martin Mourigal, GATech
 * Matthew Wilson, LANL
 
-If you have contributed to Sunny, please add your name. New contributors are welcome! For some ideas, see: [[[[Call for help]]
+If you have contributed to Sunny, please add your name. New contributors are welcome! For some ideas, see: [[Call for help]]
 
 ## Project organization
 
