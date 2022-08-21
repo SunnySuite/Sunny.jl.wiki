@@ -11,3 +11,17 @@ Right now the library API docs in https://raw.githubusercontent.com/SunnySuite/S
 ### Measure code coverage of test suite
 
 It would be nice to know how much of Sunny.jl our test suite is actually testing, and maybe include a badge on the Github repo. Apparently there are a lot of Julia tools for this. Here's one starting point: https://tamaspapp.eu/post/julia-local-coverage/
+
+To generate `.cov` files, use:
+```
+Pkg.test("Sunny"; coverage=true)
+```
+
+Maybe a better way to explore is [LocalCoverage.jl](https://github.com/JuliaCI/LocalCoverage.jl). For example,
+```
+using LocalCoverage
+generate_coverage("Sunny"; genhtml=true, show_summary=true, genxml=false) # defaults shown
+open_coverage("Sunny")
+# then, eventually
+clean_coverage(pkg; rm_directory=true)
+```
