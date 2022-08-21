@@ -1,4 +1,4 @@
-## Helpful things to do
+## Some ideas for people looking to get involved with Sunny development
 
 ### Better workflow for Sunny tutorials
 
@@ -7,3 +7,7 @@ David and Martin are working on Sunny tutorials using Jupyter notebooks. You can
 ### Better workflow for Sunny docs
 
 Right now the library API docs in https://raw.githubusercontent.com/SunnySuite/Sunny.jl/main/docs/src/library.md have a tendency to fall out of sync with the `export`ed functions in https://github.com/SunnySuite/Sunny.jl/blob/main/src/Sunny.jl . I wonder if there is a better way of setting this up to avoid redundancy. Perhaps we can look at the Documenter.jl `@autodocs` macro for inspiration: https://juliadocs.github.io/Documenter.jl/stable/man/syntax/#@autodocs-block .
+
+### Measure code coverage of test suite
+
+It would be nice to know how much of Sunny.jl our test suite is actually testing, and maybe include a badge on the Github repo. Apparently there are a lot of Julia tools for this. Here's one starting point: https://tamaspapp.eu/post/julia-local-coverage/
