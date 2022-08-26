@@ -2,8 +2,8 @@
 
 In alphabetical order:
 
-* [Kipton Barros](http://cnls.lan.gov/~kbarros), LANL
 * Xiaojian Bai, LSU
+* [Kipton Barros](http://cnls.lan.gov/~kbarros), LANL
 * Cristian Batista, UTK
 * David Dahlbom, UTK
 * Patrick Gunderson, Artist
