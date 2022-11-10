@@ -1,0 +1,23 @@
+# Methods
+
+* H. Zhang, C. D. Batista, _Classical spin dynamics based on SU(N) coherent states_, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)].
+
+* D. Dahlbom, H. Zhang, C. Miles, X. Bai, C. D. Batista, K. Barros, _Geometric integration of classical spin dynamics via a mean-field Schrödinger equation_, Phys. Rev. B **106**, 054423 (2022) [[arXiv:2204.07563](https://arxiv.org/abs/2204.07563)].
+
+* D. Dahlbom, C. Miles, H. Zhang, C. D. Batista, K. Barros, _Langevin dynamics of generalized spins as SU(N) coherent states_,
+Submitted [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
+
+
+# Applications
+
+* X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, _Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2_, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)]
+
+* H. Zhang, Z. Wang, D. Dahlbom, K. Barros, C. D. Batista, _CP2 Skyrmions and Skyrmion Crystals in Realistic Quantum Magnets_, Submitted [[arXiv:2203.15248](https://arxiv.org/abs/2203.15248)].
+
+* S.-H. Do, H. Zhang, D. A. Dahlbom, T. J. Williams, V. Ovidiu Garlea, T. Hong, T.-H. Jang, S.-W. Cheong, J.-H. Park, K. Barros, C. D. Batista, A. D. Christianson, _Understanding temperature-dependent SU(3) spin dynamics in the S=1 antiferromagnet Ba2FeSi2O7_,
+   npj Quantum Materials (accepted) [[arXiv:2205.11770](https://arxiv.org/abs/2205.11770)].
+
+* M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, _Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7_,
+Submitted [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
+
+* CoI2?
