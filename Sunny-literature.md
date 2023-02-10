@@ -20,6 +20,7 @@ Submitted [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, _Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7_,
 Submitted [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
 
-* CoI2?
+* J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, _Cubic Double Perovskites Host Noncoplanar Spin Textures_,
+Submitted [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 
 * A. Scheie,1, P. Park, J. W. Villanova, G. E. Granroth, C. L. Sarkis, Hao Zhang, M. B. Stone, Je-Geun Park, S. Okamoto, T. Berlijn,4 and D. A. Tennant, _Spin wave Hamiltonian and anomalous scattering in NiPS3_, In preparation.
