@@ -27,5 +27,5 @@ https://github.com/JuliaCI/LocalCoverage.jl/issues/31
 
 ### Contact us
 
-If you're interested in a research project within the Sunny codebase, send and email to kbarros@lanl.gov.
+If you're interested in a research project within the Sunny codebase, send an email to kbarros@lanl.gov.
 
