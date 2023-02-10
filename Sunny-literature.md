@@ -21,3 +21,5 @@ Submitted [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
 Submitted [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
 
 * CoI2?
+
+* A. Scheie,1, P. Park, J. W. Villanova, G. E. Granroth, C. L. Sarkis, Hao Zhang, M. B. Stone, Je-Geun Park, S. Okamoto, T. Berlijn,4 and D. A. Tennant, _Spin wave Hamiltonian and anomalous scattering in NiPS3_, In preparation.
