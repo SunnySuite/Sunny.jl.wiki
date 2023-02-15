@@ -21,10 +21,10 @@ julia>
 
 This is the Julia REPL, short for read-eval-print-loop. You can run code here, for example
 ```julia
-julia> exp(π * im)
+julia> exp(pi * im)
 -1.0 - 1.2246467991473532e-16im
 ```
-which verifies Euler's identity `e^{π i} = -1` to floating point accuracy, `≈ 10^-16`.
+which verifies Euler's identity $\exp(π i) = -1$ to floating point accuracy (about 16 digits).
 
 There are many resources to learn Julia. Quick tutorials are given in [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [Julia Cheat-sheet](https://juliadocs.github.io/Julia-Cheat-Sheet/). For more detail, see the [official Julia documentation](https://docs.julialang.org/).
 
