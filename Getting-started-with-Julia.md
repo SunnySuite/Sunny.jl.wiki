@@ -103,7 +103,7 @@ The Julia/Jupyter integration seems to break whenever Julia is updated. If you s
 
 # Advanced features for code development
 
-For beginning users, the previous sections are fully sufficient for running and modifying the Sunny examples. Some users may want to experiment with changes to Sunny itself. This section describes a more advanced setup for Julia code development.
+The previous sections are fully sufficient for running and modifying the Sunny examples. More advanced users may eventually want to write more involved Julia programs, or experiment with changes to Sunny itself. This section describes how to set up Julia for code development.
 
 ## Julia development with Revise.jl
 
