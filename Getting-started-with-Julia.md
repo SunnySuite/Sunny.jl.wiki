@@ -1,4 +1,4 @@
-# Getting started with Julia for users of Sunny
+Sunny is implemented in the Julia programming language, and the package will involve some Julia programming.
 
 ## Julia basics
 
