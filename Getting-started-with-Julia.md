@@ -1,4 +1,4 @@
-Sunny is implemented in the Julia programming language, and the package will involve some Julia programming.
+Sunny is implemented in the Julia programming language, and using the package will involve some Julia programming.
 
 ## Julia basics
 
