@@ -26,7 +26,7 @@ julia> exp(π * im)
 ```
 which verifies Euler's identity `e^{π i} = -1` to floating point accuracy, `≈ 10^-16`.
 
-There are many resources to learn Julia. Quick tutorials are given in [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [Julia Cheat-sheet](https://juliadocs.github.io/Julia-Cheat-Sheet/). There is also the [official Julia documentation](https://docs.julialang.org/), but you don't need to be a Julia expert get started with Sunny.
+There are many resources to learn Julia. Quick tutorials are given in [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [Julia Cheat-sheet](https://juliadocs.github.io/Julia-Cheat-Sheet/). For more detail, see the [official Julia documentation](https://docs.julialang.org/).
 
 
 ## The built-in Julia package manager
