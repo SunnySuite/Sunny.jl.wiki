@@ -71,12 +71,17 @@ search: exp exp2 Expr expm1 exp10 export exponent expanduser ExponentialBackOff 
 
 Public functions of Sunny should be similarly documented.
 
-Math symbols can be accessed with Latex-like notation. For example, typing `\pi` and then pressing Tab will produce `π`. If you see a unicode symbol that you don't know how to type, you can copy-paste it into the help prompt:
+Math symbols can be accessed with Latex-like notation. For example, typing `\pi` and then pressing `Tab` will produce `π`. If you see a unicode symbol that you don't know how to type, you can copy-paste it into the help prompt:
 
 ```
 help?> ≈
 "≈" can be typed by \approx<tab>
 ...
+```
+
+Julia allows liberal use of unicode to match math notation. Try this at the terminal:
+```julia
+exp(π * im) ≈ -1
 ```
 
 Although Julia and Matlab have similar surface syntax, there are important differences between the two languages. One crucial thing to know is that simple "for loops" over scalars are _encouraged_ in Julia, and can be used to generate code with C++ or Fortran-like speed. Vectorized style is supported in Julia, but not necessary. Like Matlab and Fortran (but unlike Python or C++), Julia uses 1-based indexing by default, so `my_array[1]` is the first element of `my_array`.
