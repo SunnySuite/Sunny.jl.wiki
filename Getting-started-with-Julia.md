@@ -91,19 +91,7 @@ Although Julia and Matlab have similar surface syntax, there are important diffe
 
 We now recommend the [Julia VSCode extension](https://www.julia-vscode.org/) for interacting with Sunny. Julia VSCode enables a notebook-like experience overlayed on top of a full-featured code-editor. Tips for working with Julia VSCode are provided in a later section.
 
-Jupyter notebooks are another option. To enable this integration, one can install the IJulia package,
-
-```
-pkg> add IJulia
-```
-
-Launch a Julia/Jupyter notebook using:
-```julia
-using IJulia
-notebook()
-```
-
-The Julia/Jupyter integration seems to break whenever Julia is updated. If you see an error about a 'missing kernel', reinstall the Julia kernel files by executing `pkg> build IJulia`.
+Jupyter notebooks are another option. Integration is possible via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. The Julia/Jupyter integration seems to break whenever Julia is updated. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
 
 
 # Advanced features for code development
