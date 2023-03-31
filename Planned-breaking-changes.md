@@ -7,3 +7,4 @@ Sunny 0.5
 * Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
 * Rename `reshape_geometry` -> `reshape_supercell` and `resize_periodically` -> `resize_supercell`.
 * Creating a `StructureFactor` (instant or static) will not automatically collect an initial sample
+* Add `merge!(sf1, sf2)` function to combine structure factors.
