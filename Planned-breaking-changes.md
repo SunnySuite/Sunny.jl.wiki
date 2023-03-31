@@ -4,4 +4,6 @@ Sunny 0.5
 * `set_coherent_state!` -> `set_coherent!`
 * `SpinWaveTheory` -> `SpinBosonTheory`
 * Make `g` a required named parameter in `SpinInfo`
+* Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
+* Rename `reshape_geometry` -> `reshape_supercell` and `resize_periodically` -> `resize_supercell`.
 * Creating a `StructureFactor` (instant or static) will not automatically collect an initial sample
