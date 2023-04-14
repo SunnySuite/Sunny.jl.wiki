@@ -8,3 +8,4 @@ Sunny 0.5
 * Rename `reshape_geometry` -> `reshape_supercell` and `resize_periodically` -> `resize_supercell`.
 * Creating a `StructureFactor` (instant or static) will not automatically collect an initial sample
 * Add `merge!(sf1, sf2)` function to combine structure factors.
+* New syntax for setting interactions from spin operators? https://github.com/SunnySuite/Sunny.jl/issues/63#issuecomment-1500905363
