@@ -5,8 +5,9 @@
 * D. Dahlbom, H. Zhang, C. Miles, X. Bai, C. D. Batista, K. Barros, _Geometric integration of classical spin dynamics via a mean-field Schrödinger equation_, Phys. Rev. B **106**, 054423 (2022) [[arXiv:2204.07563](https://arxiv.org/abs/2204.07563)].
 
 * D. Dahlbom, C. Miles, H. Zhang, C. D. Batista, K. Barros, _Langevin dynamics of generalized spins as SU(N) coherent states_,
-Submitted [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
+Phys. Rev. B 106, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
 
+* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, _Renormalized Classical Theory of Quantum Magnets_, Submitted, [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)]
 
 # Applications
 
