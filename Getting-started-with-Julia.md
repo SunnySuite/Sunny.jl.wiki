@@ -93,6 +93,7 @@ We now recommend the [Julia VSCode extension](https://www.julia-vscode.org/) for
 
 Jupyter notebooks are another option. Integration is possible via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. The Julia/Jupyter integration seems to break whenever Julia is updated. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
 
+A number of example notebooks can be found at the [SunnyTutorials](https://github.com/SunnySuite/SunnyTutorials/tree/main/Tutorials) repo.
 
 # Advanced features for code development
 
