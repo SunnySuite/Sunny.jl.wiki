@@ -19,7 +19,7 @@ Phys. Rev. B 106, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.0
    npj Quantum Materials **8**, 5 (2023) [[arXiv:2205.11770](https://arxiv.org/abs/2205.11770)].
 
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, _Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7_,
-Phys. Rev. B 107, 144427  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
+Phys. Rev. B **107**, 144427  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
 
 * J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, _Cubic Double Perovskites Host Noncoplanar Spin Textures_,
 Submitted [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
