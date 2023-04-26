@@ -22,6 +22,6 @@ Phys. Rev. B 106, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.0
 Submitted [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
 
 * J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, _Cubic Double Perovskites Host Noncoplanar Spin Textures_,
-Submitted [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
+Phys. Rev. B **107**, 144427 (2023) [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 
 * A. Scheie, P. Park, J. W. Villanova, G. E. Granroth, C. L. Sarkis, Hao Zhang, M. B. Stone, J.-G. Park, S. Okamoto, T. Berlijn, and D. A. Tennant, _Spin wave Hamiltonian and anomalous scattering in NiPS3_, Submitted [[arXiv:2302.07242]](https://arxiv.org/abs/2302.07242)
