@@ -1,5 +1,6 @@
 Sunny 0.5
 
+* Require Julia 1.9. This will allow the use of package extensions (https://docs.julialang.org/en/v1/manual/code-loading/#man-extensions) instead of Requires.jl.
 * `polarize_spin!` -> `set_dipole!`
 * `set_coherent_state!` -> `set_coherent!`
 * `SpinWaveTheory` -> `SpinBosonTheory`
