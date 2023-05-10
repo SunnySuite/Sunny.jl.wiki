@@ -15,7 +15,7 @@ Alphabetized by last name:
 * Matthew Wilson, LANL
 * Hao Zhang, LANL
 
-If you have contributed to Sunny, please add your name. New contributors are welcome! For some ideas, see: [[Call for help]]
+If you have contributed to Sunny, please add your name. New contributors are welcome! For some ideas, see: [[Help-wanted]]
 
 ## Project organization
 
