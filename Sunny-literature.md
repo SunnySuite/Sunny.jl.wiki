@@ -27,3 +27,5 @@ Submitted [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 * A. Scheie, P. Park, J. W. Villanova, G. E. Granroth, C. L. Sarkis, Hao Zhang, M. B. Stone, J.-G. Park, S. Okamoto, T. Berlijn, and D. A. Tennant, _Spin wave Hamiltonian and anomalous scattering in NiPS3_, Submitted [[arXiv:2302.07242]](https://arxiv.org/abs/2302.07242)
 
 * P. Park et al, _Tetrahedral triple-Q ordering in the metallic triangular lattice antiferromagnet Co1/3TaS2_, [[arXiv:2303.03760]](https://arxiv.org/abs/2303.03760)
+
+* C. Kim, S. Kim, P. Park, T. Kim, J. Jeong, S. Ohira-Kawamura, N. Murai, K. Nakajima, A. L. Chernyshev, M. Mourigal, S.-J. Kim, J.-G. Park, _Bond-dependent anisotropy and magnon breakdown in cobalt Kitaev triangular antiferromagnet_,  [[arXiv:2304.13236]](https://arxiv.org/abs/2304.13236)
