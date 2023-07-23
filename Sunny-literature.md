@@ -7,11 +7,11 @@
 * D. Dahlbom, C. Miles, H. Zhang, C. D. Batista, K. Barros, _Langevin dynamics of generalized spins as SU(N) coherent states_,
 Phys. Rev. B 106, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
 
-* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, _Renormalized Classical Theory of Quantum Magnets_, Submitted, [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)]
+* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, _Renormalized Classical Theory of Quantum Magnets_, Submitted, [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)].
 
 # Applications
 
-* X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, _Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2_, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)]
+* X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, _Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2_, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
 
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, _Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7_,
 Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
