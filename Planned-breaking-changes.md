@@ -12,7 +12,7 @@ Sunny 0.5
 * Rename `reshape_geometry` -> `reshape_supercell` and `resize_periodically` -> `resize_supercell`.
 * Creating a `StructureFactor` (instant or static) will not automatically collect an initial sample.
 * Add `merge!(sf1, sf2)` function to combine structure factors.
-* Remove `:large_S` mode, and replace functionality with `adapt_couplings_to_large_S_limit!(sys)`.
+* Remove `:large_S` mode, and replace functionality with `rescale_couplings_for_large_S_limit!(sys)`.
 
 **Maybe**?
 
