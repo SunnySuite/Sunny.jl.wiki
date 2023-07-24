@@ -1,12 +1,21 @@
 Sunny 0.5
 
-* Require Julia 1.9. This will allow the use of package extensions (https://docs.julialang.org/en/v1/manual/code-loading/#man-extensions) instead of Requires.jl.
+**Done**:
+
+* New syntax for setting interactions from spin operators? https://github.com/SunnySuite/Sunny.jl/issues/63#issuecomment-1500905363
+
+**Planned**:
+
 * `polarize_spin!` -> `set_dipole!`
 * `set_coherent_state!` -> `set_coherent!`
 * Make `g` a required named parameter in `SpinInfo`
-* Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
 * Rename `reshape_geometry` -> `reshape_supercell` and `resize_periodically` -> `resize_supercell`.
 * Creating a `StructureFactor` (instant or static) will not automatically collect an initial sample
 * Add `merge!(sf1, sf2)` function to combine structure factors.
-* New syntax for setting interactions from spin operators? https://github.com/SunnySuite/Sunny.jl/issues/63#issuecomment-1500905363
+
+
+**Maybe**?
+
+* Require Julia 1.9. This will allow the use of package extensions (https://docs.julialang.org/en/v1/manual/code-loading/#man-extensions) instead of Requires.jl.
+* Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
 * Remove `:large_S` mode, and replace with a function to un-renormalize.
