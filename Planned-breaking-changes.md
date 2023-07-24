@@ -2,7 +2,7 @@ Sunny 0.5
 
 **Done**:
 
-* New syntax for setting interactions from spin operators? https://github.com/SunnySuite/Sunny.jl/issues/63#issuecomment-1500905363
+* New syntax for setting interactions from spin operators? This sets the stage for generalized pair couplings: https://github.com/SunnySuite/Sunny.jl/issues/63#issuecomment-1500905363
 
 **Planned**:
 
