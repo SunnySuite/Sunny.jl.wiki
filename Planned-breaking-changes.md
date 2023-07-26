@@ -3,6 +3,7 @@ Sunny 0.5
 **Done**:
 
 * New syntax for setting interactions from spin operators? This sets the stage for generalized pair couplings: https://github.com/SunnySuite/Sunny.jl/issues/63#issuecomment-1500905363
+* Creating a `SampledCorrelations` (instant or static) will not automatically collect an initial sample.
 
 **Planned**:
 
@@ -10,7 +11,6 @@ Sunny 0.5
 * `set_coherent_state!` -> `set_coherent!`.
 * Make `g` a required named parameter in `SpinInfo`.
 * Rename `reshape_geometry` -> `reshape_supercell` and `resize_periodically` -> `resize_supercell`.
-* Creating a `StructureFactor` (instant or static) will not automatically collect an initial sample.
 * Remove `:large_S` mode, and replace functionality with `rescale_couplings_for_large_S_limit!(sys)`.
 
 **Maybe**?
