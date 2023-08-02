@@ -4,13 +4,15 @@
 
 * New syntax for setting interactions from spin operators? This sets the stage for generalized pair couplings: https://github.com/SunnySuite/Sunny.jl/issues/63#issuecomment-1500905363
 * Creating a `SampledCorrelations` (instant or static) will not automatically collect an initial sample.
-
-**Planned**:
-
 * `polarize_spin!` -> `set_dipole!`.
 * `set_coherent_state!` -> `set_coherent!`.
 * Make `g` a required named parameter in `SpinInfo`.
 * Rename `reshape_geometry` -> `reshape_supercell` and `resize_periodically` -> `resize_supercell`.
+
+**Planned**:
+
+* `connected_path` -> `connected_rlu_path`.
+* Remove `delta_function_kernel`. Allow `intensity_formula` to omit `kernel` argument to get the same behavior.
 * Remove `:large_S` mode, and replace functionality with `rescale_couplings_for_large_S_limit!(sys)`.
 
 **Maybe**?
