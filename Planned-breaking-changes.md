@@ -11,7 +11,7 @@
 
 **Planned**:
 
-* `connected_path` -> `connected_rlu_path`.
+* $\mathbf{q}$-space path in absolute units.
 * Remove `delta_function_kernel`. Allow `intensity_formula` to omit `kernel` argument to get the same behavior.
 * Remove `:large_S` mode, and replace functionality with `rescale_couplings_for_large_S_limit!(sys)`.
 
