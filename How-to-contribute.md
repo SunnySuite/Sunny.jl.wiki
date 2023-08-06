@@ -1,4 +1,16 @@
-# Tagging a release
+## Style
+
+We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
+
+## Join us on Slack
+
+Most communication happens on the `#developers` channel on the [Sunny Slack server](https://join.slack.com/t/sunny-users/shared_invite/zt-1otxwwko6-LzPtp7Fazkjx2XEqfgKqtA).
+
+## Possible starting points
+
+Check out issues on the tracker that are tagged [`Good first issue`](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+## Tagging a release
 
 We're using TagBot, so [the steps are simple](https://github.com/JuliaRegistries/Registrator.jl#triggering-new-releases-from-the-main-branch-via-the-github-app):
 
