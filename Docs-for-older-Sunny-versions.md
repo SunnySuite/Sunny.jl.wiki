@@ -3,7 +3,7 @@ https://docs.juliahub.com/Sunny/atBCQ/
 
 The is a dropdown on the bottom left of the page allowing to select the desired Sunny version.
 
-For Sunny versions prior to 0.4.3, you can build the documentation yourself locally:
+For Sunny versions _prior_ to 0.4.3, you can build the documentation yourself locally:
 
 ```
 ] add Sunny@0.3.0
