@@ -1,10 +1,15 @@
-Sunny is implemented in the Julia programming language, and using the package will involve some Julia programming.
+Sunny is implemented in the [Julia](https://julialang.org/) programming language, and using the package will involve some Julia programming.
 
 ## Julia basics
 
-The latest stable release of [Julia](https://julialang.org/) is available from the [downloads page](https://julialang.org/downloads/). Alternatively, the tool [`juliaup`](https://github.com/JuliaLang/juliaup) offers a convenient way to update Julia when new versions are released.
+We recommending starting with [`juliaup`](https://github.com/JuliaLang/juliaup). Download it from the Windows store [here](https://www.microsoft.com/store/apps/9NJNWW8PVKMN), or in the Mac/Unix terminal via the command
+```
+curl -fsSL https://install.julialang.org | sh
+```
 
-Once installed, execute the `julia` command, bringing a prompt like this:
+`juliaup` will provide the most recent Julia compiler at the time of installation. Later, use `juliaup update` to get new Julia versions as they are released.
+
+Once `juliaup` is installed, you can execute the `julia` command from a terminal (or a Windows start-menu shortcut). It should bring up a prompt like this:
 
 ```
                _
@@ -12,7 +17,7 @@ Once installed, execute the `julia` command, bringing a prompt like this:
   (_)     | (_) (_)    |
    _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
   | | | | | | |/ _` |  |
-  | | |_| | | | (_| |  |  Version 1.8.0 (2022-08-17)
+  | | |_| | | | (_| |  |  Version 1.9.2 (2023-07-05)
  _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org/ release
 |__/                   |
 
@@ -36,7 +41,7 @@ You may be familiar with package managers like `pip` and `anaconda` for Python. 
 At the Julia REPL, press the key `]` to enter the "package" mode:
 
 ```
-(@v1.8) pkg> 
+(@v1.9) pkg> 
 ```
 
 New packages can be added with the `add` command. To install Sunny, use:
