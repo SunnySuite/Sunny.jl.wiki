@@ -7,6 +7,7 @@ Alphabetized by last name:
 * [Cristian Batista](http://www.phys.utk.edu/people/faculty/batista.html), UTK
 * David Dahlbom, UTK
 * Patrick Gunderson, Artist
+* Harry Lane, GATech
 * [Ying Wai Li](https://sites.google.com/site/yingwaili/), LANL
 * Sakib Matin, LANL
 * Cole Miles, Kodiak Robotics
@@ -16,9 +17,9 @@ Alphabetized by last name:
 * Matthew Wilson, LANL
 * Hao Zhang, LANL
 
-If you have contributed to Sunny, please add your name. New contributors are welcome! For some ideas, see: [[Help-wanted]]
+If you have contributed to Sunny, please add your name. New contributors are welcome! For some ideas, see [Good first issues](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 ## Project organization
 
-The core maintainers of Sunny are David Dahlbom and Kipton Barros. Cole Miles wrote the first version. Matt Wilson developed Monte Carlo samplers and visualization tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Sam Quinn performed various code maintenance and developed tools for comparing with experimental data. Xiaojian Bai developed tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
+The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn added many features relevant to intensities calculations, and contributes to overall code maintenance and optimization. Cole Miles wrote the first version of Sunny. Matt Wilson developed Monte Carlo samplers and visualization tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Harry Lane is working on new LSWT features. Xiaojian Bai developed tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
 
