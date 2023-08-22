@@ -31,7 +31,7 @@ julia> exp(pi * im)
 ```
 which verifies Euler's identity $\exp(π i) = -1$ to floating point accuracy (about 16 digits).
 
-There are many resources to learn Julia. Quick tutorials are given in [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [Julia Cheat-sheet](https://juliadocs.github.io/Julia-Cheat-Sheet/). For more detail, see the [official Julia documentation](https://docs.julialang.org/).
+There are many resources to learn Julia. Quick references are [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [Julia Cheat-sheet](https://juliadocs.github.io/Julia-Cheat-Sheet/). For more detail, see the [official Julia documentation](https://docs.julialang.org/).
 
 
 ## The built-in Julia package manager
@@ -92,6 +92,14 @@ exp(π * im) ≈ -1
 
 Although Julia and Matlab have similar surface syntax, there are important differences between the two languages. One crucial thing to know is that simple "for loops" over scalars are _encouraged_ in Julia, and can be used to generate code with C++ or Fortran-like speed. Vectorized style is supported in Julia, but not necessary. Like Matlab and Fortran (but unlike Python or C++), Julia uses 1-based indexing by default, so `my_array[1]` is the first element of `my_array`.
 
+Note that Julia, like Python, passes data by reference. For example:
+
+```julia
+a = [10, 20] # Create a Julia array of integers
+b = a        # A new reference to the _same_ data
+b[1] = 42    # Modify the data shared by `a` and `b`
+@assert a == [42, 20]
+```
 
 ## Interactive "notebook" environment
 
