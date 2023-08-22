@@ -50,15 +50,15 @@ New packages can be added with the `add` command. To install Sunny, use:
 pkg> add Sunny
 ```
 
-Many other packages are available, and can be browsed at [JuliaHub](https://juliahub.com/ui/Packages). To run the Sunny examples, for example, you will also need to get a plotting package, `add GLMakie`.
+Many other packages are available, and can be browsed at [JuliaHub](https://juliahub.com/ui/Packages). To run the Sunny examples, you will need some additional packages. For example, `add GLMakie` is necessary to enable 3D graphics. If other packages are missing, the error message should be clear ("Package _X_ not found...").
 
-Julia packages, including Sunny, will be updated frequently. The `status` command will tell you what's installed, and whether there are newer versions available. Get updates with:
+Julia packages, including Sunny, tend to be updated frequently. To get updates, use:
 
 ```
 pkg> update
 ```
 
-Type `help` to see other commands in package mode. Use the [Backspace] key to return to the Julia prompt.
+Type `help` to learn more about package mode. Use the [Backspace] key to return to the Julia prompt.
 
 You're now ready to try the **[Sunny examples](https://sunnysuite.github.io/Sunny.jl/dev/examples/fei2_tutorial/)**! Alternatively, to learn more about Julia, keep reading.
 
