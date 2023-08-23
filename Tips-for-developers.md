@@ -2,9 +2,9 @@
 
 We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
 
-## Join us on Slack
+## Communication
 
-Most communication happens on the `#developers` channel on the [Sunny Slack server](https://join.slack.com/t/sunny-users/shared_invite/zt-1otxwwko6-LzPtp7Fazkjx2XEqfgKqtA).
+_Before_ you start working on something, please send a message to `#developers` channel on the [Sunny Slack server](https://join.slack.com/t/sunny-users/shared_invite/zt-1otxwwko6-LzPtp7Fazkjx2XEqfgKqtA).
 
 ## Possible starting points
 
