@@ -12,7 +12,7 @@ Check out issues on the tracker that are marked [Good first issue](https://githu
 
 ## Previewing docs on a PR
 
-Github actions will build and host docs for each new PR. E.g., use https://sunnysuite.github.io/Sunny.jl/previews/PR151 to see the docs associated with the 151st PR: https://github.com/SunnySuite/Sunny.jl/pull/151
+Github actions will build and host docs for each new PR. E.g., use https://sunnysuite.github.io/Sunny.jl/previews/PR151 to see the docs associated with the 151st PR.
 
 ## Tagging a release
 
