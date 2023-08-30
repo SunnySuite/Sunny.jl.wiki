@@ -8,7 +8,11 @@ _Before_ you start working on something, please send a message to `#developers` 
 
 ## Possible starting points
 
-Check out issues on the tracker that are tagged [`Good first issue`](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+Check out issues on the tracker that are marked [Good first issue](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+## Previewing docs on a PR
+
+Github actions will build and host docs for each new PR. E.g., use https://sunnysuite.github.io/Sunny.jl/previews/PR151 to see the docs associated with the 151st PR: https://github.com/SunnySuite/Sunny.jl/pull/151
 
 ## Tagging a release
 
