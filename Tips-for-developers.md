@@ -31,7 +31,7 @@ Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.t
 Makie 0.20 will bring a lot of important bugfixes. Prior to release, one can get the beta-20 branch using:
 
 ```
-]add MakieCore#sd/beta-20 Makie#sd/beta-20 WGLMakie#sd/beta-20
+] MakieCore#sd/beta-20 Makie#sd/beta-20 GLMakie#sd/beta-20 WGLMakie#sd/beta-20
 ```
 
 To checkout Makie for development, another option is:
