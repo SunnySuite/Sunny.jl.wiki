@@ -25,3 +25,23 @@ New version should appear on JuliaHub in 15 minutes.
 For this to work, you must be a _public_ member or owner of the SunnySuite org. See [Github instructions to change user visibility](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership#changing-the-visibility-of-your-organization-membership).
 
 Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.toml` file.
+
+## Development Makie
+
+Makie 0.20 will bring a lot of important bugfixes. Prior to release, one can get the beta-20 branch using:
+
+```
+]add MakieCore#sd/beta-20 Makie#sd/beta-20 WGLMakie#sd/beta-20
+```
+
+To checkout Makie for development, another option is:
+```
+activate @makie
+dev Makie
+```
+then go to `~/.julia/dev/Makie` and switch to desired branch `git checkout sd/beta-20`, then back in Julia package manager,
+```
+dev MakieCore GLMakie WGLMakie
+```
+The shared environment `@makie` makes it easy to switch back and forth between release and development branches. [Explained by Julius Krumbiegel on Slack!]
+
