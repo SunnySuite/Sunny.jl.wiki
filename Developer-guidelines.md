@@ -47,8 +47,7 @@ The shared environment `@makie` makes it easy to switch back and forth between r
 
 ## Adding coauthors to commits
 
-It is possible to add co-authors to a Github PR by adding a trailing line to the squashed commit message. Figuring out the precise line to add is tricky. This blog provides a script: https://hynek.me/til/easier-crediting-contributors-github/
-Here is the final bash script, which you might call gcoauthored:
+It is possible to add co-authors to a Github PR by adding a trailing line to the squashed commit message. Figuring out the precise line to add is tricky. [This blog post](https://hynek.me/til/easier-crediting-contributors-github/) provides a script, which you might call gcoauthored:
 ```
 #!/bin/bash
 
@@ -67,5 +66,4 @@ Co-authored-by: David A. Dahlbom <34151623+ddahlbom@users.noreply.github.com>
 
 ./gcoauthored Lazersmoke
 Co-authored-by: Sam Quinn <2996388+Lazersmoke@users.noreply.github.com>
-etc.
 ```
