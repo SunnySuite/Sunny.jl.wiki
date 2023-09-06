@@ -66,4 +66,10 @@ Co-authored-by: David A. Dahlbom <34151623+ddahlbom@users.noreply.github.com>
 
 ./gcoauthored Lazersmoke
 Co-authored-by: Sam Quinn <2996388+Lazersmoke@users.noreply.github.com>
+
+./gcoauthored hlane33 
+Co-authored-by: hlane33 <119619760+hlane33@users.noreply.github.com>
+
+./gcoauthored Hao-Phys
+Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 ```
