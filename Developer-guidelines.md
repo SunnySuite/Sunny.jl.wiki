@@ -45,3 +45,27 @@ dev MakieCore GLMakie WGLMakie
 ```
 The shared environment `@makie` makes it easy to switch back and forth between release and development branches. [Explained by Julius Krumbiegel on Slack!]
 
+## Adding coauthors to commits
+
+It is possible to add co-authors to a Github PR by adding a trailing line to the squashed commit message. Figuring out the precise line to add is tricky. This blog provides a script: https://hynek.me/til/easier-crediting-contributors-github/
+Here is the final bash script, which you might call gcoauthored:
+```
+#!/bin/bash
+
+account=$1
+data=$(curl -s https://api.github.com/users/$account)
+id=$(echo $data | jq .id)
+name=$(echo $data | jq --raw-output '.name // .login')
+
+printf "Co-authored-by: %s <%d+%s@users.noreply.github.com>\n" "$name" $id $account
+```
+
+Execution looks like this:
+```
+./gcoauthored ddahlbom 
+Co-authored-by: David A. Dahlbom <34151623+ddahlbom@users.noreply.github.com>
+
+./gcoauthored Lazersmoke
+Co-authored-by: Sam Quinn <2996388+Lazersmoke@users.noreply.github.com>
+etc.
+```
