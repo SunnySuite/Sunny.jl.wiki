@@ -10,11 +10,12 @@ We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
 
 Check out issues on the tracker that are marked [Good first issue](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [Help wanted](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
 
-## Previewing docs on a PR
+## Other tips
+### Previewing docs on a PR
 
 Github actions will build and host docs for each new PR. E.g., use https://sunnysuite.github.io/Sunny.jl/previews/PR151 to see the docs associated with the 151st PR.
 
-## Tagging a release
+### Tagging a release
 
 We're using TagBot, so [the steps are simple](https://github.com/JuliaRegistries/Registrator.jl#triggering-new-releases-from-the-main-branch-via-the-github-app):
 
@@ -26,7 +27,7 @@ For this to work, you must be a _public_ member or owner of the SunnySuite org. 
 
 Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.toml` file.
 
-## Development Makie
+### Development Makie
 
 Makie 0.20 will bring a lot of important bugfixes. Prior to release, one can get the beta-20 branch using:
 
@@ -45,7 +46,7 @@ dev MakieCore GLMakie WGLMakie
 ```
 The shared environment `@makie` makes it easy to switch back and forth between release and development branches. [Explained by Julius Krumbiegel on Slack!]
 
-## Adding coauthors to commits
+### Adding coauthors to commits
 
 It is possible to add co-authors to a Github PR by adding a trailing line to the squashed commit message. Figuring out the precise line to add is tricky. [This blog post](https://hynek.me/til/easier-crediting-contributors-github/) provides a script, which you might call gcoauthored:
 ```
@@ -59,17 +60,10 @@ name=$(echo $data | jq --raw-output '.name // .login')
 printf "Co-authored-by: %s <%d+%s@users.noreply.github.com>\n" "$name" $id $account
 ```
 
-Execution looks like this:
+Or copy-paste from here:
 ```
-./gcoauthored ddahlbom 
 Co-authored-by: David A. Dahlbom <34151623+ddahlbom@users.noreply.github.com>
-
-./gcoauthored Lazersmoke
 Co-authored-by: Sam Quinn <2996388+Lazersmoke@users.noreply.github.com>
-
-./gcoauthored hlane33 
-Co-authored-by: hlane33 <119619760+hlane33@users.noreply.github.com>
-
-./gcoauthored Hao-Phys
+Co-authored-by: Harry Lane <119619760+hlane33@users.noreply.github.com>
 Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 ```
