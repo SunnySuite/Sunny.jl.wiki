@@ -1,10 +1,10 @@
-## Style
-
-We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
-
 ## Communication
 
 _Before_ you start working on something, please send a message to `#developers` channel on the [Sunny Slack server](https://join.slack.com/t/sunny-users/shared_invite/zt-1otxwwko6-LzPtp7Fazkjx2XEqfgKqtA).
+
+## Style
+
+We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
 
 ## Possible starting points
 
