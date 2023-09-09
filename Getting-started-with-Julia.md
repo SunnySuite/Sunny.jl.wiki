@@ -111,7 +111,7 @@ In the main Sunny documentation, there is a notebook download link at the top of
 
 # Advanced features for code development
 
-The previous sections are fully sufficient for running and modifying the Sunny examples. Eventually, however, you want to write more involved Julia programs, or experiment with changes to Sunny itself. This section describes how to set up Julia for code development.
+The previous sections are fully sufficient for running and modifying the Sunny examples. Later, you may want to write more involved Julia programs, or experiment with changes to Sunny itself. This section describes how to set up Julia for code development.
 
 ## Julia development with Revise.jl
 
