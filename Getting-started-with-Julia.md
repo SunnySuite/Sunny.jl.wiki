@@ -107,7 +107,7 @@ For advanced Julia/Sunny code development, we recommend the [Julia-VSCode](https
 
 Jupyter notebooks are another option. Integration is possible via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. The Julia/Jupyter integration seems to break whenever Julia is updated. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
 
-A number of example notebooks can be found at the [SunnyTutorials](https://github.com/SunnySuite/SunnyTutorials/tree/main/Tutorials) repo.
+In the main Sunny documentation, there is a notebook download link at the top of each example page, e.g., the [FeI2 tutorial](https://sunnysuite.github.io/Sunny.jl/dev/examples/fei2_tutorial/). Additional notebooks can be found at the [SunnyTutorials](https://github.com/SunnySuite/SunnyTutorials/tree/main/Tutorials) repo.
 
 # Advanced features for code development
 
