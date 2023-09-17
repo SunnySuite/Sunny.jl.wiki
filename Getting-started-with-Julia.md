@@ -103,9 +103,11 @@ b[1] = 42    # Modify the data shared by `a` and `b`
 
 ## Interactive "notebook" environment
 
-For advanced Julia/Sunny code development, we recommend the [Julia-VSCode](https://www.julia-vscode.org/) development environment. Julia-VSCode enables a notebook-like experience overlayed on top of a full-featured code-editor. Tips for working with Julia VSCode are provided in a later section.
+For advanced Julia/Sunny code development, we strongly recommend the [Julia-VSCode](https://www.julia-vscode.org/) development environment. Julia-VSCode enables a notebook-like experience overlayed on top of a full-featured code-editor. For example, one can load a Julia source file (`*.jl`), see inline documentation, and evaluate individual lines of code using the command `[Shift-Enter]`.
 
-Jupyter notebooks are another option. Integration is possible via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. The Julia/Jupyter integration seems to break whenever Julia is updated. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
+VSCode is also a convenient way to load and evaluate Jupyter notebooks. Just drag the notebook file onto the VSCode icon.
+
+Another way to load Jupyter notebooks is through the more traditional web interface. Julia can launch this interface via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. This Julia/Jupyter integration is somewhat brittle. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
 
 In the main Sunny documentation, there is a notebook download link at the top of each example page, e.g., the [FeI2 tutorial](https://sunnysuite.github.io/Sunny.jl/dev/examples/fei2_tutorial/). Additional notebooks can be found at the [SunnyTutorials](https://github.com/SunnySuite/SunnyTutorials/tree/main/Tutorials) repo.
 
