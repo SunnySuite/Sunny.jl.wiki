@@ -11,6 +11,7 @@ We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
 Check out issues on the tracker that are marked [Good first issue](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [Help wanted](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
 
 ## Other tips
+
 ### Previewing docs on a PR
 
 Github actions will build and host docs for each new PR. E.g., use https://sunnysuite.github.io/Sunny.jl/previews/PR151 to see the docs associated with the 151st PR.
@@ -67,3 +68,10 @@ Co-authored-by: Sam Quinn <2996388+Lazersmoke@users.noreply.github.com>
 Co-authored-by: Harry Lane <119619760+hlane33@users.noreply.github.com>
 Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 ```
+
+## Planned breaking changes
+
+**Maybe**:
+
+* Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
+* Remove `biquad` argument to `set_exchange!` and force to go through the more general `set_pair_coupling!` interface.
