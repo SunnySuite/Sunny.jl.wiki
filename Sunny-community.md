@@ -24,9 +24,9 @@ The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn add
 
 ## Broader community
 
-### 2023 Oak Ridge workshop on spin waves
+### 2023 Oak Ridge workshop
 
-https://conference.sns.gov/event/383/
+[Analyzing Neutron Spectroscopy Data with (Linear) Spin-Wave Theory](https://conference.sns.gov/event/383/)
 
 ![ornl2023-group-reduced](https://github.com/SunnySuite/Sunny.jl/assets/290205/372101ca-1b91-4a58-9b37-e84c570abec1)
 
