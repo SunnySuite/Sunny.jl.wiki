@@ -1,4 +1,4 @@
-## Contributors to Sunny
+## Core contributors to Sunny
 
 Alphabetized by last name:
 
@@ -6,7 +6,6 @@ Alphabetized by last name:
 * [Kipton Barros](http://cnls.lan.gov/~kbarros), LANL
 * [Cristian Batista](http://www.phys.utk.edu/people/faculty/batista.html), UTK
 * David Dahlbom, UTK
-* Patrick Gunderson, Artist
 * Harry Lane, GATech
 * [Ying Wai Li](https://sites.google.com/site/yingwaili/), LANL
 * Sakib Matin, LANL
@@ -22,4 +21,14 @@ If you have contributed to Sunny, please add your name. New contributors are wel
 ## Project organization
 
 The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn added many features relevant to intensities calculations, and contributes to overall code maintenance and optimization. Cole Miles wrote the first version of Sunny. Matt Wilson developed Monte Carlo samplers and visualization tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Harry Lane developed features related to LSWT and the KPM module. Xiaojian Bai developed tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
+
+## Broader community
+
+### 2023 Oak Ridge workshop on spin waves
+
+![ornl2023-group-reduced](https://github.com/SunnySuite/Sunny.jl/assets/290205/372101ca-1b91-4a58-9b37-e84c570abec1)
+
+### 2022 Oak Ridge workshop on spin waves
+
+![ornl2022-reduced](https://github.com/SunnySuite/Sunny.jl/assets/290205/9b298daa-3ff4-4bb6-8829-1922a1905d46)
 
