@@ -73,8 +73,11 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 
 **Maybe**:
 
-* Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
+* Explicit units with Unitful.jl 
+* More atomic information in crystal, e.g., explicit charge states.
+* AtomsBase compatibility
 * Remove `biquad` argument to `set_exchange!` and force to go through the more general `set_pair_coupling!` interface.
+* Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
 
 ## Docs for older versions
 
