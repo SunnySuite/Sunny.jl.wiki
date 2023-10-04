@@ -20,7 +20,7 @@ If you have contributed to Sunny, please add your name. New contributors are wel
 
 ## Project organization
 
-The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn added many features relevant to intensities calculations, and contributes to overall code maintenance and optimization. Cole Miles wrote the first version of Sunny. Matt Wilson developed Monte Carlo samplers and visualization tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Harry Lane developed features related to LSWT and the KPM module. Xiaojian Bai developed tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
+The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn added many features relevant to intensities calculations, and contributes to overall code maintenance and optimization. Cole Miles wrote the first version of Sunny. Matt Wilson developed Monte Carlo samplers and visualization tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Harry Lane developed features related to LSWT and the KPM module, and began porting the SpinW examples. Xiaojian Bai developed tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
 
 ## Broader community
 
