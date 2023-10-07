@@ -75,12 +75,15 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 
 ## Planned breaking changes
 
+* `set_onsite_coupling!` and `set_pair_coupling!` now prefer a closure
+* Removal of `spin_operators`. Use `spin_matrices` instead.
+* Replace `large_S_spin_operators` and `large_S_stevens_operators` with `spin_matrices(Inf)` and stevens_matrices(Inf)`.
+* Remove `biquad` argument to `set_exchange!`. Use the more general `set_pair_coupling!` interface instead.
+
 **Maybe**:
 
 * Explicit units with Unitful.jl 
-* More atomic information in crystal, e.g., explicit charge states.
-* AtomsBase compatibility
-* Remove `biquad` argument to `set_exchange!` and force to go through the more general `set_pair_coupling!` interface.
+* AtomsBase compatibility. Will require more atomic information in crystal, e.g., explicit charge states.
 * Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
 
 ## Docs for older versions
