@@ -78,6 +78,8 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 * `reciprocal_space_path` takes `dq` in inverse Å, rather than density in Å.
 * `dynamical_correlations` takes target `dω` in meV, and rounds to integer. This replaces `nω`.
 
+Should `broaden_energy` take an _integrated_ broadening kernel? This would allow taking the Dirac-function limit without special hacks. For example, it would support replacing `broaden_energy(sc, vals, (ω,ω₀)->lorentzian(ω-ω₀, η))` with `η` that is `ω₀` dependent and goes to zero with `ω₀`.
+
 **Maybe**:
 
 * Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
