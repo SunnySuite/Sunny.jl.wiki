@@ -2,14 +2,14 @@ Sunny is implemented in the [Julia](https://julialang.org/) programming language
 
 ## Julia basics
 
-We recommending starting with [`juliaup`](https://github.com/JuliaLang/juliaup). Download it from the Windows store [here](https://www.microsoft.com/store/apps/9NJNWW8PVKMN), or in the Mac/Unix terminal via the command
+Download [`juliaup`](https://github.com/JuliaLang/juliaup) from the Windows store [here](https://www.microsoft.com/store/apps/9NJNWW8PVKMN), or in the Mac/Unix terminal via the command
 ```
 curl -fsSL https://install.julialang.org | sh
 ```
 
-`juliaup` will provide the most recent Julia compiler at the time of installation. Later, use `juliaup update` to get new Julia versions as they are released.
+This will provide the latest Julia compiler at the time of installation. Later, use `juliaup update` to get new Julia versions as they are released.
 
-Once `juliaup` is installed, you can execute the `julia` command from a terminal (or a Windows start-menu shortcut). It should bring up a prompt like this:
+Now you can execute the `julia` command from a terminal (or a Windows start-menu shortcut). It should bring up a prompt like this:
 
 ```
                _
@@ -24,14 +24,14 @@ Once `juliaup` is installed, you can execute the `julia` command from a terminal
 julia> 
 ```
 
-This is the Julia REPL, short for read-eval-print-loop. You can run code here, for example
+You can run code from the REPL prompt, for example,
 ```julia
 julia> exp(pi * im)
 -1.0 - 1.2246467991473532e-16im
 ```
-which verifies Euler's identity $\exp(π i) = -1$ to floating point accuracy (about 16 digits).
+which verifies Euler's identity $\exp(π i) = -1$ to about 16 digits.
 
-There are many resources to learn Julia. Quick references are [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [Julia Cheat-sheet](https://juliadocs.github.io/Julia-Cheat-Sheet/). For more detail, see the [official Julia documentation](https://docs.julialang.org/).
+Julia code looks a bit like Matlab, but using Julia feels more like a mixture of Python (flexible) and Fortran/C++ (performant). Concise Julia references are [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [_Julia Cheat-sheet_](https://juliadocs.github.io/Julia-Cheat-Sheet/). For more detail, see the [official Julia documentation](https://docs.julialang.org/).
 
 
 ## The built-in Julia package manager
@@ -50,7 +50,12 @@ New packages can be added with the `add` command. To install Sunny, use:
 pkg> add Sunny
 ```
 
-Many other packages are available, and can be browsed at [JuliaHub](https://juliahub.com/ui/Packages). To run the Sunny examples, you will need some additional packages. For example, `add GLMakie, WGLMakie` will enable Sunny's 3D graphics. If other packages are missing, the error message should be clear ("Package _X_ not found...").
+To enable 3D graphics, additionally install
+```
+pkg> add GLMakie, WGLMakie
+```
+
+Many other packages are available, and can be browsed at [JuliaHub](https://juliahub.com/ui/Packages), but these three should be enough to get started.
 
 Julia packages, including Sunny, tend to be updated frequently. To get updates, use:
 
@@ -103,13 +108,13 @@ b[1] = 42    # Modify the data shared by `a` and `b`
 
 ## Interactive "notebook" environment
 
-For advanced Julia/Sunny code development, we strongly recommend the [Julia-VSCode](https://www.julia-vscode.org/) development environment. Julia-VSCode enables a notebook-like experience overlayed on top of a full-featured code-editor. For example, one can load a Julia source file (`*.jl`), see inline documentation, and evaluate individual lines of code using the command `[Shift-Enter]`.
+For advanced Julia/Sunny code development, we strongly recommend the [Julia-VSCode](https://www.julia-vscode.org/) development environment. Julia-VSCode enables a notebook-like experience overlayed on top of a full-featured code-editor. For example, one can load a Julia source file (`*.jl`), evaluate individual lines of code using the command `[Shift-Enter]`, and inspect data structures through a graphic interface.
 
 VSCode is also a convenient way to load and evaluate Jupyter notebooks. Just drag the notebook file onto the VSCode icon.
 
 Another way to load Jupyter notebooks is through the more traditional web interface. Julia can launch this interface via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. This Julia/Jupyter integration is somewhat brittle. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
 
-In the main Sunny documentation, there is a notebook download link at the top of each example page, e.g., the [FeI² tutorial](https://sunnysuite.github.io/Sunny.jl/dev/examples/fei2_tutorial.html). Additional notebooks can be found at the [SunnyTutorials](https://github.com/SunnySuite/SunnyTutorials/tree/main/Tutorials) repo.
+In the main Sunny documentation, there is a notebook download link at the top of each example page, e.g., the [FeI₂ tutorial](https://sunnysuite.github.io/Sunny.jl/dev/examples/01_LSWT_SU3_FeI2.html).
 
 # Advanced features for code development
 
@@ -156,7 +161,7 @@ will open the definition of the `sort` function in the VSCode editor. The `@edit
 
 ## Developing the Sunny source code
 
-The [Git version control system](https://git-scm.com/) makes it possible to fearlessly experiment with code modifications. To get the latest development branch of Sunny, use:
+Julia makes it easy to experiment with changes to any package.
 
 ```
 pkg> rm Sunny
@@ -165,10 +170,11 @@ pkg> dev Sunny
 
 This will download (more specifically, `git clone`) the source code for Sunny into the local directory `~/.julia/dev/Sunny/`. If you've installed Revise, modifications to the files here will be immediately picked up by a running Julia process.
 
-A full introduction to Git is beyond the scope of this document, but here are some basics. Open a terminal in the `~/.julia/dev/Sunny/` directory and type `git status`. You should see that the directory is free of changes, i.e., "clean". Try modifying some source file. Now `git status` will show name of the file that was changed. Type `git diff` to see the specific changes made. You can revert these changes with the command `git checkout <filename>`. Other useful commands include `git add <filenames>` and `git commit`, which will enter changes into the database (repository) of tracked changes (commits). `git log` will show a history of commits. The commands `git pull` and `git push` will download and upload, respectively, from the "origin" repository (in this case, the one hosted on Github). If you actually try this, you will likely find that `git push` reports an error stating that you don't have write access to the main Sunny repository. The recommend workflow is to [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) Sunny on Github. The forked version can be checked out using `pkg> dev <GithubURL>`. Changes in a fork can be considered for incorporation into Sunny using a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/).
+
+The [Git version control system](https://git-scm.com/) makes it easy to track changes to a codebase. A full introduction to Git is beyond the scope of this document, but here are some basics. Open a terminal in the `~/.julia/dev/Sunny/` directory and type `git status`. You should see that the directory is free of changes, i.e., "clean". Try modifying some source file. Now `git status` will show name of the file that was changed. Type `git diff` to see the specific changes made. You can revert these changes with the command `git checkout <filename>`. Other useful commands include `git add <filenames>` and `git commit`, which will enter changes into the database (repository) of tracked changes (commits). `git log` will show a history of commits. The commands `git pull` and `git push` will download and upload, respectively, from the "origin" repository (in this case, the one hosted on Github). If you actually try this, you will likely find that `git push` reports an error stating that you don't have write access to the main Sunny repository. The recommend workflow is to [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) Sunny on Github. The forked version can be checked out using `pkg> dev <GithubURL>`. Changes in a fork can be considered for incorporation into Sunny using a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/).
 
 Instead of entering Git commands in the terminal, it's usually more convenient to use a graphical user interface. VSCode has nice built-in Git support, and more extensions can be added (the [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph) extension is nice).
 
 ## Short course on 'Advanced Scientific Computing'
 
-To learn more about software development best practices, it may be worthwhile to see the lectures for Tim Holy's [short course](https://github.com/timholy/AdvancedScientificComputing/blob/main/schedule/schedule_2023.md).
+To learn more about software development with Julia, Tim Holy created a nice [short course on advanced scientific computing](https://github.com/timholy/AdvancedScientificComputing/blob/main/schedule/schedule_2023.md).
