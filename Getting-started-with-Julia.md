@@ -63,6 +63,11 @@ Julia packages, including Sunny, tend to be updated frequently. To get updates, 
 pkg> update
 ```
 
+Updates to Sunny will sometimes introduce breaking changes. To downgrade to any [previous Sunny release](https://sunnysuite.github.io/Sunny.jl/dev/versions.html), you can employ an explicit version number, e.g.,
+```
+pkg> add Sunny@0.5.6
+```
+
 Type `help` to learn more about package mode. Use the [Backspace] key to return to the Julia prompt.
 
 You're now ready to try the **[Sunny examples](https://sunnysuite.github.io/Sunny.jl/dev/examples/fei2_tutorial.html)**! Alternatively, to learn more about Julia, keep reading.
