@@ -1,4 +1,4 @@
-Sunny is implemented in the [Julia](https://julialang.org/) programming language, and using the package will involve some Julia programming.
+The Sunny package is accessed through the [Julia](https://julialang.org/) programming language.
 
 ## Julia basics
 
