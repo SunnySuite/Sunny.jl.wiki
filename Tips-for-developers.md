@@ -14,7 +14,7 @@ Check out issues on the tracker that are marked [Good first issue](https://githu
 
 ### Previewing docs on a PR
 
-Github actions will build and host docs for each new PR. E.g., use https://sunnysuite.github.io/Sunny.jl/previews/PR151 to see the docs associated with the 151st PR.
+Github actions will build and host docs for each new PR. E.g., the docs for PR151 are at https://sunnysuite.github.io/Sunny.jl/previews/PR151. To find this link, navigate to "Checks passed" on a PR, go to "details", and click on the "deployed" action.
 
 ### Tagging a release
 
@@ -27,6 +27,10 @@ New version should appear on JuliaHub in 15 minutes.
 For this to work, you must be a _public_ member or owner of the SunnySuite org. See [Github instructions to change user visibility](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership#changing-the-visibility-of-your-organization-membership).
 
 Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.toml` file.
+
+### Triggering contributed-docs rebuild
+
+Click on the green check on the line with the last commit info. This brings up a dropdown, one line of which is "Documentation." Click the "details" link on that line. This brings you to.a page with details about the build, and there's a button to rerun the job on the upper right.
 
 ### Development Makie
 
