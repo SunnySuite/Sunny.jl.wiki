@@ -16,7 +16,7 @@ Alphabetized by last name:
 * Matthew Wilson, LANL
 * Hao Zhang, LANL
 
-If you have contributed to Sunny, please add your name. New contributors are welcome! For some ideas, see [Good first issues](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+If you have contributed significantly to Sunny, please remind us and we'll add you to the list. New contributors are welcome! For some ideas, see [Good first issues](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 ## Project organization
 
