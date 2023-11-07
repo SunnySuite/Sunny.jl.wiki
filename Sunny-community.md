@@ -1,4 +1,4 @@
-## Core contributors to Sunny
+## Significant contributors to Sunny
 
 Alphabetized by last name:
 
