@@ -51,10 +51,6 @@ dev MakieCore GLMakie WGLMakie
 ```
 The shared environment `@makie` makes it easy to switch back and forth between release and development branches. [Explained by Julius Krumbiegel on Slack!]
 
-See also: 
- - https://discourse.julialang.org/t/how-to-display-moving-objects-in-makie-jl/54282/9
- - https://discourse.julialang.org/t/makie-linking-cameras-in-multiple-3d-plots/83309/6
-
 ### Adding coauthors to commits
 
 It is possible to add co-authors to a Github PR by adding a trailing line to the squashed commit message. Figuring out the precise line to add is tricky. [This blog post](https://hynek.me/til/easier-crediting-contributors-github/) provides a script, which you might call gcoauthored:
