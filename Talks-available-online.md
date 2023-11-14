@@ -2,6 +2,8 @@
 
 Workshop: [Analyzing Neutron Spectroscopy Data with (Linear) Spin-Wave Theory](https://conference.sns.gov/event/383/)
 
+(Talks were recorded, but have not been posted yet.)
+
 ## 2023 KITP workshop
 
 Workshop: [A new spin on quantum magnets](https://online.kitp.ucsb.edu/online/qmagnets23)
