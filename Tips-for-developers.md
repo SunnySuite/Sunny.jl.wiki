@@ -20,6 +20,7 @@ Github actions will build and host docs for each new PR. E.g., the docs for PR15
 
 We're using TagBot, so [the steps are simple](https://github.com/JuliaRegistries/Registrator.jl#triggering-new-releases-from-the-main-branch-via-the-github-app):
 
+* Review changes and mark the release date in `docs/src/versions.md`.
 * Open the latest commit on github and add a comment, `@JuliaRegistrator register`. TagBot will respond with a comment on that same commit.
 
 New version should appear on JuliaHub in 15 minutes.
