@@ -2,19 +2,19 @@
 
 Alphabetized by last name:
 
-* [Xiaojian Bai](https://www.ornl.gov/staff-profile/xiaojian-bai), LSU
-* [Kipton Barros](http://cnls.lan.gov/~kbarros), LANL
-* [Cristian Batista](http://www.phys.utk.edu/people/faculty/batista.html), UTK
-* David Dahlbom, UTK
-* Harry Lane, GATech
-* [Ying Wai Li](https://sites.google.com/site/yingwaili/), LANL
-* Sakib Matin, LANL
+* [Xiaojian Bai](https://www.ornl.gov/staff-profile/xiaojian-bai), Louisiana State U.
+* [Kipton Barros](http://cnls.lan.gov/~kbarros), Los Alamos National Lab.
+* [Cristian Batista](http://www.phys.utk.edu/people/faculty/batista.html), U. Tennessee Knoxville
+* David Dahlbom, U. Tennessee Knoxville
+* Harry Lane, Georgia Tech.
+* [Ying Wai Li](https://sites.google.com/site/yingwaili/), Los Alamos National Lab.
+* Sakib Matin, Los Alamos National Lab.
 * Cole Miles, Kodiak Robotics
-* [Martin Mourigal](https://physics.gatech.edu/user/martin-mourigal), GATech
-* [Sam Quinn](https://github.com/Lazersmoke), GATech
+* [Martin Mourigal](https://physics.gatech.edu/user/martin-mourigal), Georgia Tech.
+* [Sam Quinn](https://github.com/Lazersmoke), Georgia Tech.
 * Zhentao Wang, Zhejiang University
-* Matthew Wilson, LANL
-* Hao Zhang, LANL
+* Matthew Wilson, Los Alamos National Lab.
+* Hao Zhang, Los Alamos National Lab.
 
 If you have contributed significantly to Sunny, please remind us and we'll add you to the list. New contributors are welcome! For some ideas, see [Good first issues](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
