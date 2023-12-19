@@ -33,24 +33,23 @@ Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.t
 
 Click on the green check on the line with the last commit info. This brings up a dropdown, one line of which is "Documentation." Click the "details" link on that line. This brings you to.a page with details about the build, and there's a button to rerun the job on the upper right.
 
-### Development Makie
+### Temporary environments
 
-Makie 0.20 will bring a lot of important bugfixes. Prior to release, one can get the beta-20 branch using:
+It can be convenient to have an environment with different package versions, e.g.
+```
+activate @sunny-stable
+add Sunny, GLMakie
+```
 
+To create an environment with development Makie:
 ```
-] add Makie#sd/beta-20 MakieCore#sd/beta-20 GLMakie#sd/beta-20 WGLMakie#sd/beta-20
-```
-
-To checkout Makie for development, another option is:
-```
-activate @makie
+activate @makie-dev
 dev Makie
 ```
-then go to `~/.julia/dev/Makie` and switch to desired branch `git checkout sd/beta-20`, then back in Julia package manager,
+then go to `~/.julia/dev/Makie` and switch to desired branch `git checkout <branch>`, then back in Julia package manager,
 ```
 dev MakieCore GLMakie WGLMakie
 ```
-The shared environment `@makie` makes it easy to switch back and forth between release and development branches. [Explained by Julius Krumbiegel on Slack!]
 
 ### Adding coauthors to commits
 
