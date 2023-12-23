@@ -89,6 +89,7 @@ Should `broaden_energy` take an _integrated_ broadening kernel? This would allow
 
 **In process*:
 
+* Extra functions in PlottingExt
 * `set_onsite_coupling!` and `set_pair_coupling!` now prefer a closure
 * Removal of `spin_operators`. Use `spin_matrices` instead.
 * Replace `large_S_spin_operators` and `large_S_stevens_operators` with `spin_matrices(Inf)` and stevens_matrices(Inf)`.
