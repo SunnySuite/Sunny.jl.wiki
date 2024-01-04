@@ -52,7 +52,7 @@ pkg> add Sunny
 
 To enable 3D graphics, additionally install
 ```
-pkg> add GLMakie, WGLMakie
+pkg> add GLMakie
 ```
 
 Many other packages are available, and can be browsed at [JuliaHub](https://juliahub.com/ui/Packages), but these three should be enough to get started.
