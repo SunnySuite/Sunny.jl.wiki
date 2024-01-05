@@ -68,7 +68,7 @@ Updates to Sunny will sometimes introduce breaking changes. To downgrade to any 
 pkg> add Sunny@0.5.6
 ```
 
-Type `help` to learn more about package mode. Use the [Backspace] key to return to the Julia prompt.
+Type `help` to learn more about package mode. Use the [Backspace] key to return to the `julia>` prompt.
 
 You're now ready to try the **[Sunny examples](https://sunnysuite.github.io/Sunny.jl/dev/examples/01_LSWT_SU3_FeI2.html)**! Alternatively, to learn more about Julia, keep reading.
 
