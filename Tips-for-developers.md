@@ -82,6 +82,7 @@ Should `broaden_energy` take an _integrated_ broadening kernel? This would allow
 
 **Maybe**:
 
+* `minimize_energy!` should require a number of iterations.
 * Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
 * Explicit units with Unitful.jl 
 * AtomsBase compatibility. Will require more atomic information in crystal, e.g., explicit charge states.
