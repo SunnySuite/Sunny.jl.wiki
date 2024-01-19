@@ -14,7 +14,7 @@ Check out issues on the tracker that are marked [Good first issue](https://githu
 
 ### Previewing docs on a PR
 
-Github actions will build and host docs for each new PR. E.g., the docs for PR151 are at https://sunnysuite.github.io/Sunny.jl/previews/PR151. To find this link, navigate to "Checks passed" on a PR, go to "details", and click on the "deployed" action.
+Github actions will build and host docs for each PR in progress. To find the link, navigate to "Checks passed" on a PR, go to "details", and click on the "deployed" action.
 
 ### Tagging a release
 
