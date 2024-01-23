@@ -6,10 +6,6 @@ _Before_ you start working on something, please send a message to `#developers` 
 
 We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
 
-## Possible starting points
-
-Check out issues on the tracker that are marked [Good first issue](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or [Help wanted](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
-
 ## Other tips
 
 ### Previewing docs on a PR
@@ -119,4 +115,12 @@ julia --project=@.   # load Julia with 'docs' activated
 include("make.jl")   # build the docs
 
 # open SUNNYPATH/docs/build/index.html in browser
+```
+
+## Modifying git remotes
+
+For example:
+```
+git remote add lzr https://github.com/Lazersmoke/Sunny.jl.git
+git remote rm lzr
 ```
