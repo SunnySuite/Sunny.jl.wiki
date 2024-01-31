@@ -82,6 +82,7 @@ Should `broaden_energy` take an _integrated_ broadening kernel? This would allow
 * Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
 * Explicit units with Unitful.jl 
 * AtomsBase compatibility. Will require more atomic information in crystal, e.g., explicit charge states.
+* Should SpinInfo ($S$ and $g$-tensor) go into Crystal?
 * Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
 
 **In process*:
