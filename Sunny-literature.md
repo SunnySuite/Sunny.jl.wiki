@@ -16,7 +16,7 @@ Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/22
 
 # Applications
 
-* X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI$_2$*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
+* X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
 
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, *Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7*,
 Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
@@ -38,5 +38,7 @@ Submitted [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 
 * A. Scheie, P. Park, J. W. Villanova, G. E. Granroth, C. L. Sarkis, Hao Zhang, M. B. Stone, J.-G. Park, S. Okamoto, T. Berlijn, and D. A. Tennant, *Spin wave Hamiltonian and anomalous scattering in NiPS3*, Submitted [[arXiv:2302.07242]](https://arxiv.org/abs/2302.07242)
 
-* P. Park et al, *Tetrahedral triple-Q ordering in the metallic triangular lattice antiferromagnet Co1/3TaS2*, Submitted [[arXiv:2303.03760]](https://arxiv.org/abs/2303.03760)
+* P. Park et al., *Tetrahedral triple-Q ordering in the metallic triangular lattice antiferromagnet Co1/3TaS2*, Submitted [[arXiv:2303.03760]](https://arxiv.org/abs/2303.03760)
+
+* J. Nagl et al., *Excitation Spectrum and Spin Hamiltonian of the Frustrated Quantum Ising Magnet Pr3BWO9* [[arXiv:2402.14107]](https://arxiv.org/abs/2402.14107)
 
