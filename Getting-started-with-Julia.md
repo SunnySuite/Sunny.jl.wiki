@@ -55,7 +55,7 @@ To enable 3D graphics, additionally install
 pkg> add GLMakie
 ```
 
-Many other packages are available, and can be browsed at [JuliaHub](https://juliahub.com/ui/Packages), but these three should be enough to get started.
+Many other packages are available, and can be browsed at [JuliaHub](https://juliahub.com/ui/Packages), but these two are enough to get started.
 
 Julia packages, including Sunny, tend to be updated frequently. To get updates, use:
 
