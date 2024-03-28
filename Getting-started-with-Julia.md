@@ -33,6 +33,30 @@ which verifies Euler's identity $\exp(π i) = -1$ to about 16 digits.
 
 Julia code looks a bit like Matlab, but using Julia feels more like a mixture of Python (flexible) and Fortran/C++ (performant). Concise Julia references are [_Learn X in Y minutes, where X=Julia_](https://learnxinyminutes.com/docs/julia/) and the [_Julia Cheat-sheet_](https://juliadocs.github.io/Julia-Cheat-Sheet/). For more detail, see the [official Julia documentation](https://docs.julialang.org/).
 
+## Trouble installing?
+
+It should be possible to install all Sunny dependencies without administrator access. Install `juliaup` into a custom directory with the `-p` option. For example, on Mac or Linux, a natural location would be `.juliainstall` within the user's home directory:
+
+```
+curl -fsSL https://install.julialang.org | sh -s -- -p ~/.juliaupinstall
+```
+
+For VSCode on Windows, choose the "User Installer", which is available from the usual [download page](https://code.visualstudio.com/download).
+
+At some institutions, it may be necessary to set up proxy servers so that Julia can connect to the internet. From a Mac or Linux, this might involve setting environment variables within the Unix shell prior to launching Julia:
+
+```
+export http_proxy=http://proxyout.lanl.gov:8080
+export https_proxy=http://proxyout.lanl.gov:8080
+```
+
+Alternatively, these environment variables can be set from within a running Julia process:
+
+```
+ENV["http_proxy"] = "http://proxyout.lanl.gov:8080"
+ENV["https_proxy"] = "http://proxyout.lanl.gov:8080"
+```
+
 
 ## The built-in Julia package manager
 
