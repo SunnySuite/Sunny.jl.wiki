@@ -73,7 +73,6 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 
 * `reciprocal_space_path` takes `dq` in inverse Å, rather than density in Å.
 * `dynamical_correlations` takes target `dω` in meV, and rounds to integer. This replaces `nω`.
-* Require standard spacegroup setting (ITC).
 * Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
 
 **Maybe**:
@@ -84,8 +83,14 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 * AtomsBase compatibility. Will require more atomic information in crystal, e.g., explicit charge states.
 * Should SpinInfo ($S$ and $g$-tensor) go into Crystal?
 * Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
+* Should `broaden_energy` take an _integrated_ broadening kernel? This would allow taking the Dirac-function limit without special hacks. For example, it would support replacing `broaden_energy(sc, vals, (ω,ω₀)->lorentzian(ω-ω₀, η))` with `η` that is `ω₀` dependent and goes to zero with `ω₀`.
 
-Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning? From Joe, these are the transformation matrices from conventional to primitive settings:
+### Symmetry changes
+
+* If only a spacegroup number is provided, require symmetry ops from standard spacegroup setting (ITC).
+
+* Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning? From Joe, these are the transformation matrices from conventional to primitive settings:
+
 ```julia
 f2p = [1,1,0; 0,1,1; 1,0,1] / 2
 i2p = [1,1,-1; -1,1,1; 1,-1,1] / 2
@@ -106,9 +111,6 @@ I: x+1/2,y+1/2,z+1/2
 R: x+2/3,y+1/3,z+1/3
    x+1/3,y+2/3,z+2/3
 ```
-
-Should `broaden_energy` take an _integrated_ broadening kernel? This would allow taking the Dirac-function limit without special hacks. For example, it would support replacing `broaden_energy(sc, vals, (ω,ω₀)->lorentzian(ω-ω₀, η))` with `η` that is `ω₀` dependent and goes to zero with `ω₀`.
-
 
 ## Docs for older versions
 
