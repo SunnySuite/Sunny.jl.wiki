@@ -73,6 +73,8 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 
 * `reciprocal_space_path` takes `dq` in inverse Å, rather than density in Å.
 * `dynamical_correlations` takes target `dω` in meV, and rounds to integer. This replaces `nω`.
+* Require standard spacegroup setting (ITC).
+* Rescaling LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
 
 Should `broaden_energy` take an _integrated_ broadening kernel? This would allow taking the Dirac-function limit without special hacks. For example, it would support replacing `broaden_energy(sc, vals, (ω,ω₀)->lorentzian(ω-ω₀, η))` with `η` that is `ω₀` dependent and goes to zero with `ω₀`.
 
@@ -85,13 +87,6 @@ Should `broaden_energy` take an _integrated_ broadening kernel? This would allow
 * Should SpinInfo ($S$ and $g$-tensor) go into Crystal?
 * Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
 
-**In process*:
-
-* Extra functions in PlottingExt
-* `set_onsite_coupling!` and `set_pair_coupling!` now prefer a closure
-* Removal of `spin_operators`. Use `spin_matrices` instead.
-* Replace `large_S_spin_operators` and `large_S_stevens_operators` with `spin_matrices(Inf)` and stevens_matrices(Inf)`.
-* Remove `biquad` argument to `set_exchange!`. Use the more general `set_pair_coupling!` interface instead.
 
 ## Docs for older versions
 
