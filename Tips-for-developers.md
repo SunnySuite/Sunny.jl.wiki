@@ -89,7 +89,18 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 
 * If only a spacegroup number is provided, require symmetry ops from standard spacegroup setting (ITC).
 
-* Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning? From Joe, these are the transformation matrices from conventional to primitive settings:
+* Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning? 
+
+Bravais defines transformation to primitive using:
+```julia
+using Bravais
+for c in ('F', 'I', 'R', 'C', 'A')
+    println("Center $c")
+    println(primitivebasismatrix(c)) 
+end
+```
+
+Joe might be using different ones?
 
 ```julia
 f2p = [1,1,0; 0,1,1; 1,0,1] / 2
