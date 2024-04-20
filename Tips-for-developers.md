@@ -74,11 +74,11 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 * `reciprocal_space_path` takes `dq` in inverse Å, rather than density in Å.
 * `dynamical_correlations` takes target `dω` in meV, and rounds to integer. This replaces `nω`.
 * Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
+* Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
 
 **Maybe**:
 
 * `minimize_energy!` should require a number of iterations.
-* Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
 * Explicit units with Unitful.jl 
 * AtomsBase compatibility. Will require more atomic information in crystal, e.g., explicit charge states.
 * Should SpinInfo ($S$ and $g$-tensor) go into Crystal?
