@@ -42,3 +42,4 @@ Submitted [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 
 * J. Nagl et al., *Excitation Spectrum and Spin Hamiltonian of the Frustrated Quantum Ising Magnet Pr3BWO9* [[arXiv:2402.14107]](https://arxiv.org/abs/2402.14107)
 
+* H. Zhang, S.-Z. Lin, *Multipolar Skyrmion Crystals in Non-Kramers Doublet Systems* [[arXiv:2404.14404]](https://arxiv.org/abs/2404.14404)
