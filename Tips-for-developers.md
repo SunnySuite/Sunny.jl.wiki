@@ -94,7 +94,7 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 
 * If only a spacegroup number is provided, require symmetry ops from standard spacegroup setting (ITC).
 
-* ~~Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning?~~ [Too confusing to split Wyckoffs]
+* ~~Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning?~~ [Too confusing to split atoms in a Wyckoff]
 
 Bravais defines transformation to primitive using:
 ```julia
