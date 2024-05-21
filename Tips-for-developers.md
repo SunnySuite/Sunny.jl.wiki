@@ -69,11 +69,16 @@ Co-authored-by: Harry Lane <119619760+hlane33@users.noreply.github.com>
 Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 ```
 
-## Planned breaking changes
+## Planned breaking changes 0.6
+
+* Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
+* Correct sign of magnetic moment
+* Fix intensities from classical dynamics (remove $\Delta \omega$ factor)
+
+## Planned breaking changes 0.7
 
 * `reciprocal_space_path` takes `dq` in inverse Å, rather than density in Å.
 * `dynamical_correlations` takes target `dω` in meV, and rounds to integer. This replaces `nω`.
-* Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
 * Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
 
 **Maybe**:
@@ -89,7 +94,7 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 
 * If only a spacegroup number is provided, require symmetry ops from standard spacegroup setting (ITC).
 
-* Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning? 
+* ~~Reorder atoms so that those in the standard primitive cell (distinct under centering operations) are contiguous at the beginning?~~ [Too confusing to split Wyckoffs]
 
 Bravais defines transformation to primitive using:
 ```julia
