@@ -80,6 +80,7 @@ Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
 * `reciprocal_space_path` takes `dq` in inverse Å, rather than density in Å.
 * `dynamical_correlations` takes target `dω` in meV, and rounds to integer. This replaces `nω`.
 * Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
+* Swap ``q`` convention in structure factor to match documentation?
 
 **Maybe**:
 
