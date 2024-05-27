@@ -77,13 +77,13 @@ Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 * Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
 * Correct sign of magnetic moment
 * Fix intensities from classical dynamics (remove $\Delta \omega$ factor)
+* Swap ``q`` convention in structure factor to match documentation?
 
 ## Planned breaking changes 0.7
 
 * `reciprocal_space_path` takes `dq` in inverse Å, rather than density in Å.
 * `dynamical_correlations` takes target `dω` in meV, and rounds to integer. This replaces `nω`.
 * Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
-* Swap ``q`` convention in structure factor to match documentation?
 
 **Maybe**:
 
