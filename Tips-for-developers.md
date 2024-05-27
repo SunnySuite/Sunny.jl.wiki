@@ -67,6 +67,9 @@ Co-authored-by: David A. Dahlbom <34151623+ddahlbom@users.noreply.github.com>
 Co-authored-by: Sam Quinn <2996388+Lazersmoke@users.noreply.github.com>
 Co-authored-by: Harry Lane <119619760+hlane33@users.noreply.github.com>
 Co-authored-by: Hao Zhang (张浩) <18704443+Hao-Phys@users.noreply.github.com>
+Co-authored-by: Xiaojian Bai <39226486+XiaojianBai@users.noreply.github.com>
+Co-authored-by: AlinNiraula <156613755+AlinNiraula@users.noreply.github.com>
+Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 ```
 
 ## Planned breaking changes 0.6
