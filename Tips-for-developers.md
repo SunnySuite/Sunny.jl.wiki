@@ -4,7 +4,7 @@ _Before_ you start working on something, please send a message to `#developers` 
 
 ## Style
 
-We follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle
+We mostly follow the BlueStyle guidelines: https://github.com/invenia/BlueStyle, but with flexibility in spaces around binary operations (e.g. `a*x + b`).
 
 ## Other tips
 
