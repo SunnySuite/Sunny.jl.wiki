@@ -50,7 +50,7 @@ export http_proxy=http://proxyout.lanl.gov:8080
 export https_proxy=http://proxyout.lanl.gov:8080
 ```
 
-Alternatively, these environment variables can be set from within a running Julia process:
+Consider adding these to your `.bashrc` or `.zshrc` configuration file. In a pinch, one can also set environment variables from within a running Julia process:
 
 ```
 ENV["http_proxy"] = "http://proxyout.lanl.gov:8080"
