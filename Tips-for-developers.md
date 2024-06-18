@@ -23,7 +23,7 @@ New version should appear on JuliaHub in 15 minutes.
 
 For this to work, you must be a _public_ member or owner of the SunnySuite org. See [Github instructions to change user visibility](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership#changing-the-visibility-of-your-organization-membership).
 
-Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.toml` file.
+Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.toml` file and update `versions.md`.
 
 ### Triggering contributed-docs rebuild
 
