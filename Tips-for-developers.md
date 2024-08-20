@@ -78,7 +78,7 @@ Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 * Use lower-case `s` as SU(2) label, to distinguish from operators `S`.
 * `minimize_energy!` should require a number of iterations.
 * `SpinInfo` to `Pair{Int, Moment}`
-* Remove `latvecs` from `System` constructor. Instead, create an empty system and require a reshaping.
+* Remove `latvecs` from `System` constructor. Instead, create a single chemical cell and expect reshaping.
 * If only a spacegroup number is provided, require symmetry ops from standard spacegroup setting (ITC).
 
 ## Docs for older versions
