@@ -64,7 +64,7 @@ ENV["https_proxy"] = "http://proxyout.lanl.gov:8080"
 
 ## The built-in Julia package manager
 
-You may be familiar with package managers like `pip` and `anaconda` for Python. In Julia this functionality is built-in.
+You may be familiar with package managers like `pip` and `anaconda` for Python. In Julia this functionality is built in.
 
 At the Julia REPL, press the key `]` to enter the "package" mode:
 
