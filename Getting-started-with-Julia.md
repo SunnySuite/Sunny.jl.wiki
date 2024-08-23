@@ -43,8 +43,12 @@ curl -fsSL https://install.julialang.org | sh -s -- -p ~/.juliaupinstall
 
 For VSCode on Windows, choose the "User Installer", which is available from the usual [download page](https://code.visualstudio.com/download).
 
-At some institutions, it may be necessary to set up proxy servers so that Julia can connect to the internet. From a Mac or Linux, this might involve setting environment variables within the Unix shell prior to launching Julia:
+At some institutions, you may need to set environment variables so that Julia can connect to the internet through a proxy.
 
+<details>
+<summary>Instructions for LANL</summary>
+
+From the terminal, set the following environment variables:
 ```
 export http_proxy=http://proxyout.lanl.gov:8080
 export https_proxy=http://proxyout.lanl.gov:8080
@@ -56,7 +60,7 @@ Consider adding these to your `.bashrc` or `.zshrc` configuration file. In a pin
 ENV["http_proxy"] = "http://proxyout.lanl.gov:8080"
 ENV["https_proxy"] = "http://proxyout.lanl.gov:8080"
 ```
-
+</details>
 
 ## The built-in Julia package manager
 
@@ -139,7 +143,7 @@ b[1] = 42    # Modify the data shared by `a` and `b`
 
 For advanced Julia/Sunny code development, we strongly recommend the [Julia-VSCode](https://www.julia-vscode.org/) development environment. Julia-VSCode enables a notebook-like experience overlayed on top of a full-featured code-editor. For example, one can load a Julia source file (`*.jl`), evaluate individual lines of code using the command `[Shift-Enter]`, and inspect data structures through a graphic interface.
 
-VSCode is also a convenient way to load and evaluate Jupyter notebooks. Just drag the notebook file onto the VSCode icon.
+VSCode also has experimental support for Julia + Jupyter notebooks. Just drag the notebook file onto the VSCode icon.
 
 Another way to load Jupyter notebooks is through the more traditional web interface. Julia can launch this interface via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. This Julia/Jupyter integration is somewhat brittle. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
 
