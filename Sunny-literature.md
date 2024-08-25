@@ -1,3 +1,5 @@
+_Add your paper here! There will be an "Edit" button on the top-right once you log into Github._ 
+
 # Methods
 
 * H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)].
