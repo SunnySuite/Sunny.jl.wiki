@@ -197,11 +197,10 @@ will open the definition of the `sort` function in the VSCode editor. The `@edit
 Julia makes it easy to experiment with changes to any package.
 
 ```
-pkg> rm Sunny
 pkg> dev Sunny
 ```
 
-This will download (more specifically, `git clone`) the source code for Sunny into the local directory `~/.julia/dev/Sunny/`. If you've installed Revise, modifications to the files here will be immediately picked up by a running Julia process.
+This will download (more specifically, `git clone`) the source code for Sunny into the local directory `~/.julia/dev/Sunny/`. If you've installed Revise, modifications to the files here will be immediately picked up by a running Julia process. To go back to the release version of Sunny, use `add Sunny`.
 
 
 The [Git version control system](https://git-scm.com/) makes it easy to track changes to a codebase. A full introduction to Git is beyond the scope of this document, but here are some basics. Open a terminal in the `~/.julia/dev/Sunny/` directory and type `git status`. You should see that the directory is free of changes, i.e., "clean". Try modifying some source file. Now `git status` will show name of the file that was changed. Type `git diff` to see the specific changes made. You can revert these changes with the command `git checkout <filename>`. Other useful commands include `git add <filenames>` and `git commit`, which will enter changes into the database (repository) of tracked changes (commits). `git log` will show a history of commits. The commands `git pull` and `git push` will download and upload, respectively, from the "origin" repository (in this case, the one hosted on Github). If you actually try this, you will likely find that `git push` reports an error stating that you don't have write access to the main Sunny repository. The recommend workflow is to [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) Sunny on Github. The forked version can be checked out using `pkg> dev <GithubURL>`. Changes in a fork can be considered for incorporation into Sunny using a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/).
