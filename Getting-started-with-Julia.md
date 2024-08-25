@@ -24,7 +24,7 @@ Now you can execute the `julia` command from a terminal (or a Windows start-menu
 julia> 
 ```
 
-You can run code from the prompt, for example,
+This allows for interactive code evaluation, e.g.,
 ```julia
 julia> exp(pi * im)
 -1.0 - 1.2246467991473532e-16im
