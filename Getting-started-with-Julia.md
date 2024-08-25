@@ -24,7 +24,7 @@ Now you can execute the `julia` command from a terminal (or a Windows start-menu
 julia> 
 ```
 
-You can run code from the REPL prompt, for example,
+You can run code from the prompt, for example,
 ```julia
 julia> exp(pi * im)
 -1.0 - 1.2246467991473532e-16im
@@ -66,7 +66,7 @@ ENV["https_proxy"] = "http://proxyout.lanl.gov:8080"
 
 You may be familiar with package managers like `pip` and `anaconda` for Python. In Julia this functionality is built in.
 
-At the Julia REPL, press the key `]` to enter the "package" mode:
+At the Julia prompt, press the key `]` to enter the "package" mode:
 
 ```
 (@v1.10) pkg> 
@@ -102,7 +102,7 @@ You're now ready to try the **[Sunny examples](https://sunnysuite.github.io/Sunn
 
 ## Getting help
 
-Julia has built-in help. From the REPL, enter `?` to enter the help mode, and then enter a function or type name to get documentation. For example:
+Julia has built-in help. From the prompt, enter `?` to enter the help mode, and then enter a function or type name to get documentation. For example:
 ```
 help?> exp
 search: exp exp2 Expr expm1 exp10 export exponent expanduser ExponentialBackOff ldexp frexp nextpow
@@ -164,17 +164,17 @@ Revise allows a running Julia process to dynamically pick up changes to package 
 
 Enable Revise by default in every Julia session by [following the instructions here](https://timholy.github.io/Revise.jl/stable/config/).
 
-Revise works great for redefining function definitions, but has [some limitations](https://timholy.github.io/Revise.jl/stable/limitations/). In particular, Revise does _not_ support redefining `struct` datatypes. If a `struct` is modified, then the REPL must be restarted.
+Revise works great for redefining function definitions, but has [some limitations](https://timholy.github.io/Revise.jl/stable/limitations/). In particular, Revise does _not_ support redefining `struct` datatypes. If a `struct` is modified, then Julia must be restarted.
 
 ## The Julia extension in VSCode
 
 [VSCode](https://code.visualstudio.com/) is a powerful text editor, and hosts the official [Julia development environment](https://www.julia-vscode.org/).
 
-Much of the power of VSCode comes from extensions. Download these through the Extensions panel, accessible by clicking the appropriate icon on the left of the VSCode window (alternatively, by selecting the `View -> Extensions` menu item). Search "julia" to find the Julia extension and click Install. A restart of VSCode may then be required. You'll know the Julia extension is working correctly if you can load a `.jl` file and see syntax highlighting. The blue status bar at the bottom of the window will also print some Julia information. The first launch of the Julia extension may take a while to complete (for example, the "Indexing packages..." step might take a couple minutes). Once the extension has fully loaded, a lot of powerful features become available. To see how it should look, see the [Julia for VSCode](https://www.julia-vscode.org/) landing page. Features include "auto-complete" suggestions while typing, pop-up documentation on mouse-hover, an integrated REPL, an integrated debugger, a plot panel, and more.
+Much of the power of VSCode comes from extensions. Download these through the Extensions panel, accessible by clicking the appropriate icon on the left of the VSCode window (alternatively, by selecting the `View -> Extensions` menu item). Search "julia" to find the Julia extension and click Install. A restart of VSCode may then be required. You'll know the Julia extension is working correctly if you can load a `.jl` file and see syntax highlighting. The blue status bar at the bottom of the window will also print some Julia information. The first launch of the Julia extension may take a while to complete (for example, the "Indexing packages..." step might take a couple minutes). Once the extension has fully loaded, a lot of powerful features become available. To see how it should look, see the [Julia for VSCode](https://www.julia-vscode.org/) landing page. Features include "auto-complete" suggestions while typing, pop-up documentation on mouse-hover, an integrated debugger, a plot panel, and more.
 
-The Command Palette can help to discover VSCode functionality. Access it through the `View -> Command Palette...` menu item (Shift-Command-P on Mac, or Shift-Ctrl-P on Windows). Here you can type keywords to get a list of command suggestions. For example, entering "julia repl" will suggest the `Julia: Start REPL` command. Press Enter to launch a Julia REPL, which will appear at the bottom of the VSCode window. This running Julia process integrates with other Julia-VSCode features in a powerful way.
+The Command Palette can help to discover VSCode functionality. Access it through the `View -> Command Palette...` menu item (Shift-Command-P on Mac, or Shift-Ctrl-P on Windows). Here you can type keywords to get a list of command suggestions. For example, entering "julia repl" will suggest the `Julia: Start REPL` command (read-eval-print loop). Press Enter to launch a Julia process, which will appear at the bottom of the VSCode window. This running Julia process integrates with other Julia-VSCode features in a powerful way.
 
-You can interactively evaluate code in any file `.jl` using the Shift-Enter (Mac), which maps to `Julia: Execute Code in REPL and Move`. This command will send the Julia expression under the cursor to the running Julia REPL for evaluation. The result of evaluation will be displayed "inline" in the text editor using a distinct color. Effectively, one gets the power and interactivity of a Jupyter notebook, but with the convenience of working with ordinary `.jl` files.
+You can interactively evaluate code in any file `.jl` using the Shift-Enter (Mac), which maps to `Julia: Execute Code in REPL and Move`. This command will send the Julia expression under the cursor to the running Julia process for evaluation. The result of evaluation will be displayed "inline" in the text editor using a distinct color. Effectively, one gets the power and interactivity of a Jupyter notebook, but with the convenience of working with ordinary `.jl` files.
 
 Every window in VSCode represents a standalone process. In most cases, you will probably want to do all work entirely in a single VSCode window. To develop a package, it is useful to load the directory containing all source files into the VSCode window (e.g., using `File -> Open ...`). You can then navigate the files from within VSCode.
 
