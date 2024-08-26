@@ -98,7 +98,7 @@ pkg> add Sunny@0.5.6
 
 Type `help` to learn more about package mode. Use the [Backspace] key to return to the `julia>` prompt.
 
-You're now ready to try the **[Sunny examples](https://sunnysuite.github.io/Sunny.jl/dev/examples/01_LSWT_SU3_FeI2.html)**! Alternatively, to learn more about Julia, keep reading.
+You're now ready to try the **[Sunny examples](https://sunnysuite.github.io/Sunny.jl/dev/examples/01_LSWT_CoRh2O4)**! Alternatively, to learn more about Julia, keep reading.
 
 ## Getting help
 
@@ -146,8 +146,6 @@ For advanced Julia/Sunny code development, we strongly recommend the [Julia-VSCo
 VSCode also has experimental support for Julia + Jupyter notebooks. Just drag the notebook file onto the VSCode icon.
 
 Another way to load Jupyter notebooks is through the more traditional web interface. Julia can launch this interface via the [IJulia](https://github.com/JuliaLang/IJulia.jl) package. Install with `] add IJulia` and, back at the Julia prompt, launch a notebook with `using IJulia; notebook()`. This Julia/Jupyter integration is somewhat brittle. If you see an error about a 'missing kernel', reinstall the Julia kernel files with `] build IJulia`.
-
-In the main Sunny documentation, there is a notebook download link at the top of each example page, e.g., the [FeI₂ tutorial](https://sunnysuite.github.io/Sunny.jl/dev/examples/01_LSWT_SU3_FeI2.html).
 
 # Advanced features for code development
 
