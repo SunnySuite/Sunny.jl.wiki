@@ -17,7 +17,7 @@ Now you can execute the `julia` command from a terminal (or a Windows start-menu
   (_)     | (_) (_)    |
    _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
   | | | | | | |/ _` |  |
-  | | |_| | | | (_| |  |  Version 1.10.3 (2024-04-30)
+  | | |_| | | | (_| |  |  Version 1.10.5 (2024-08-27)
  _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org/ release
 |__/                   |
 
@@ -93,7 +93,7 @@ pkg> update
 
 Updates to Sunny will sometimes introduce breaking changes. To downgrade to any [previous Sunny release](https://sunnysuite.github.io/Sunny.jl/dev/versions.html), you can employ an explicit version number, e.g.,
 ```
-pkg> add Sunny@0.5.6
+pkg> add Sunny@0.6.1
 ```
 
 Type `help` to learn more about package mode. Use the [Backspace] key to return to the `julia>` prompt.
