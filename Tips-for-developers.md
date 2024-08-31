@@ -105,8 +105,13 @@ include("make.jl")   # build the docs
 
 ## Modifying git remotes
 
-For example:
+Add a remote, e.g.,
 ```
 git remote add lzr https://github.com/Lazersmoke/Sunny.jl.git
+git remote add haophys https://github.com/Hao-Phys/Sunny.jl.git
+```
+
+Remove a remote, e.g.,
+```
 git remote rm lzr
 ```
