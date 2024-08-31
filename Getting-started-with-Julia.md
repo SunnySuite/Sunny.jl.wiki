@@ -93,7 +93,7 @@ pkg> update
 
 Updates to Sunny will sometimes introduce breaking changes. To downgrade to any [previous Sunny release](https://sunnysuite.github.io/Sunny.jl/dev/versions.html), you can employ an explicit version number, e.g.,
 ```
-pkg> add Sunny@0.6.1
+pkg> add Sunny@0.7
 ```
 
 Type `help` to learn more about package mode. Use the [Backspace] key to return to the `julia>` prompt.
