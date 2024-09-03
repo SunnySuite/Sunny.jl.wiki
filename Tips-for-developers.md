@@ -27,7 +27,7 @@ Afterwards, remember to increment the `version = "X.X.X"` line in the `Project.t
 
 ### Triggering contributed-docs rebuild
 
-Click on the green check on the line with the last commit info. This brings up a dropdown, one line of which is "Documentation." Click the "details" link on that line. This brings you to.a page with details about the build, and there's a button to rerun the job on the upper right.
+Click on the green check on the line with the last commit info. This brings up a dropdown, one line of which is "Documentation." Click the "details" link on that line, which brings up details about the build. There's a button to rerun the job on the upper right.
 
 ### Temporary environments
 
