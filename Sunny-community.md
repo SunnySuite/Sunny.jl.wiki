@@ -5,7 +5,7 @@ Alphabetized by last name:
 * [Xiaojian Bai](https://www.lsu.edu/physics/people/faculty/bai.php), LSU
 * [Kipton Barros](http://cnls.lan.gov/~kbarros), Los Alamos National Lab.
 * [Cristian Batista](http://www.phys.utk.edu/people/faculty/batista.html), U. Tennessee Knoxville
-* David Dahlbom, U. Tennessee Knoxville
+* David Dahlbom, Oak Ridge National Lab.
 * Harry Lane, ISIS and Manchester University
 * [Ying Wai Li](https://sites.google.com/site/yingwaili/), Los Alamos National Lab.
 * Sakib Matin, Los Alamos National Lab.
