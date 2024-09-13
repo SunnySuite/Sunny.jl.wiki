@@ -19,7 +19,7 @@ Alphabetized by last name:
 * Matthew Wilson, Los Alamos National Lab.
 * Hao Zhang, Los Alamos National Lab.
 
-If you have contributed significantly to Sunny, please remind us and we'll add you to the list. New contributors are welcome! For some ideas, see [Good first issues](https://github.com/SunnySuite/Sunny.jl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+If you have contributed significantly to Sunny, please remind us and we'll add you to the list. New contributors are welcome! Join our `#developers` channel on the [Sunny Slack](https://join.slack.com/t/sunny-users/shared_invite/zt-1otxwwko6-LzPtp7Fazkjx2XEqfgKqtA).
 
 ## Project organization
 
