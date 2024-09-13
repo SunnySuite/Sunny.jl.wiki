@@ -11,10 +11,10 @@ Alphabetized by last name:
 * Sakib Matin, Los Alamos National Lab.
 * Cole Miles, Kodiak Robotics
 * [Martin Mourigal](https://physics.gatech.edu/user/martin-mourigal), Georgia Tech.
-* Alin Niraula, LSU.
+* Alin Niraula, LSU
 * [Daniel Pajerowski](https://www.ornl.gov/staff-profile/daniel-m-pajerowski), Oak Ridge National Lab.
 * [Sam Quinn](https://github.com/Lazersmoke), Georgia Tech.
-* Bhushan Thipe, LSU.
+* Bhushan Thipe, LSU
 * Zhentao Wang, Zhejiang University
 * Matthew Wilson, Los Alamos National Lab.
 * Hao Zhang, Los Alamos National Lab.
