@@ -2,7 +2,7 @@
 
 Alphabetized by last name:
 
-* [Xiaojian Bai](https://www.ornl.gov/staff-profile/xiaojian-bai), Louisiana State U.
+* [Xiaojian Bai](https://www.lsu.edu/physics/people/faculty/bai.php), LSU
 * [Kipton Barros](http://cnls.lan.gov/~kbarros), Los Alamos National Lab.
 * [Cristian Batista](http://www.phys.utk.edu/people/faculty/batista.html), U. Tennessee Knoxville
 * David Dahlbom, U. Tennessee Knoxville
@@ -11,8 +11,10 @@ Alphabetized by last name:
 * Sakib Matin, Los Alamos National Lab.
 * Cole Miles, Kodiak Robotics
 * [Martin Mourigal](https://physics.gatech.edu/user/martin-mourigal), Georgia Tech.
+* Alin Niraula, LSU.
 * [Daniel Pajerowski](https://www.ornl.gov/staff-profile/daniel-m-pajerowski), Oak Ridge National Lab.
 * [Sam Quinn](https://github.com/Lazersmoke), Georgia Tech.
+* Bhushan Thipe, LSU.
 * Zhentao Wang, Zhejiang University
 * Matthew Wilson, Los Alamos National Lab.
 * Hao Zhang, Los Alamos National Lab.
