@@ -6,7 +6,7 @@ Alphabetized by last name:
 * [Kipton Barros](http://cnls.lan.gov/~kbarros), Los Alamos National Lab.
 * [Cristian Batista](http://www.phys.utk.edu/people/faculty/batista.html), U. Tennessee Knoxville
 * David Dahlbom, Oak Ridge National Lab.
-* Harry Lane, ISIS and Manchester University
+* Harry Lane, University of St Andrews.
 * [Ying Wai Li](https://sites.google.com/site/yingwaili/), Los Alamos National Lab.
 * Sakib Matin, Los Alamos National Lab.
 * Cole Miles, Kodiak Robotics
