@@ -20,7 +20,7 @@ If you have contributed significantly to Sunny, please remind us and we'll add y
 
 ## Project organization
 
-The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn added many features relevant to intensities calculations, and contributes to overall code maintenance and optimization. Cole Miles wrote the first version of Sunny. Matt Wilson developed Monte Carlo samplers and visualization tools. Sakib Matin developed model fitting tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Harry Lane developed features related to LSWT and the KPM module. Harry and Bhushan Thipe made initial ports of the SpinW examples. Alin Niraula and Xiaojian Bai developed support for spiral LSWT. Xiaojian also developed tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
+The current core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn added many features relevant to intensities calculations, and contributes to overall code maintenance and optimization. Cole Miles wrote the first version of Sunny. Matt Wilson developed Monte Carlo samplers and visualization tools. Sakib Matin developed model fitting tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Harry Lane developed features related to LSWT and the KPM module. Harry and Bhushan Thipe ported the SpinW examples. Alin Niraula and Xiaojian Bai developed the spiral LSWT module. Xiaojian also developed tests and helped design the user interface. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
 
 ## Broader community
 
@@ -35,6 +35,7 @@ The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn add
 Methods for modeling transport and dynamics of quantum magnets, May 28-31
 
 ![2024-lanl-reduced](https://github.com/user-attachments/assets/698e86ec-51b9-4a1c-ae16-a1757bb617d8)
+![pajarito-reduced](https://github.com/user-attachments/assets/6bd42153-7be4-414f-a257-983ddc58cab8)
 
 ### 2023 Oak Ridge workshop
 
