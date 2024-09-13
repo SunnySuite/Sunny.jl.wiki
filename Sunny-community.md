@@ -24,6 +24,18 @@ The core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn add
 
 ## Broader community
 
+### 2024 Oak Ridge workshop
+
+[Analyzing Neutron Scattering Magnetic Data with Sunny.jl](https://conference.sns.gov/event/452/)
+
+<img src="https://github.com/user-attachments/assets/53ff1889-cfba-417f-bcfd-be4ed61ddb47" alt="Group image" height="500">
+
+### 2024 Los Alamos workshop
+
+Methods for modeling transport and dynamics of quantum magnets, May 28-31
+
+![2024-lanl-reduced](https://github.com/user-attachments/assets/698e86ec-51b9-4a1c-ae16-a1757bb617d8)
+
 ### 2023 Oak Ridge workshop
 
 [Analyzing Neutron Spectroscopy Data with (Linear) Spin-Wave Theory](https://conference.sns.gov/event/383/)
