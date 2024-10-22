@@ -28,9 +28,6 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * S.-H. Do, H. Zhang, D. A. Dahlbom, T. J. Williams, V. Ovidiu Garlea, T. Hong, T.-H. Jang, S.-W. Cheong, J.-H. Park, K. Barros, C. D. Batista, A. D. Christianson, *Understanding temperature-dependent SU(3) spin dynamics in the S=1 antiferromagnet Ba2FeSi2O7*,
    npj Quantum Materials **8**, 5 (2023) [[arXiv:2205.11770](https://arxiv.org/abs/2205.11770)].
 
-* M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, *Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7*,
-Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
-
 * X. Bai, S.-S. Zhang, H. Zhang, Z. L. Dun, W. A. Phelan, V. O. Garlea, M. Mourigal, C. D. Batista, *Instabilities of heavy magnons in an anisotropic magnet*, Nature Communications **14**, 4199 (2023) [[arXiv:2107.05694](https://arxiv.org/abs/2107.05694)]. 
 
 * C. Kim, S. Kim, P. Park, T. Kim, J. Jeong, S. Ohira-Kawamura, N. Murai, K. Nakajima, A. L. Chernyshev, M. Mourigal, S.-J. Kim, J.-G. Park, *Bond-dependent anisotropy and magnon breakdown in cobalt Kitaev triangular antiferromagnet*, Nature Physics **19** (11), 1624-1629 (2023) [[arXiv:2304.13236]](https://arxiv.org/abs/2304.13236)
