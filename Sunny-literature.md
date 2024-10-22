@@ -32,8 +32,7 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * C. Kim, S. Kim, P. Park, T. Kim, J. Jeong, S. Ohira-Kawamura, N. Murai, K. Nakajima, A. L. Chernyshev, M. Mourigal, S.-J. Kim, J.-G. Park, *Bond-dependent anisotropy and magnon breakdown in cobalt Kitaev triangular antiferromagnet*, Nature Physics **19** (11), 1624-1629 (2023) [[arXiv:2304.13236]](https://arxiv.org/abs/2304.13236)
 
-* J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, *Cubic Double Perovskites Host Noncoplanar Spin Textures*,
-Submitted [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
+* J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, *Cubic Double Perovskites Host Noncoplanar Spin Textures*, npj Quantum Materials **9** (1), 48 (2024). [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 
 * A. Scheie, P. Park, J. W. Villanova, G. E. Granroth, C. L. Sarkis, Hao Zhang, M. B. Stone, J.-G. Park, S. Okamoto, T. Berlijn, and D. A. Tennant, *Spin wave Hamiltonian and anomalous scattering in NiPS3*, Phys. Rev. B **108**, 104402 (2023) [[arXiv:2302.07242]](https://arxiv.org/abs/2302.07242)
 
