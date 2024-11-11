@@ -49,3 +49,5 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * P. Park, E. A. Ghioldi, A. F. May, J. A. Kolopus, A. A. Podlesnyak, J. A. M. Paddison, C. D. Batista, A. E. Trumper, L. O. Manuel, M. B. Stone, G. B. Halász and A. D. Christianson, *Anomalous continuum scattering and higher-order van Hove singularity in the strongly anisotropic S = 1/2 triangular lattice antiferromagnet*, Nature Communications **15**, 7264 (2024) [[arXiv:2403.03210]](https://arxiv.org/abs/2403.03210)
 
 * P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Contrasting dynamical properties of single-Q and triple-Q magnetic orderings in a triangular lattice antiferromagnet*, [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
+
+* H. Lane, M. Mourigal, *Thermally-induced mimicry of quantum cluster excitations and implications for the magnetic transition in FePX3*, [[arXiv:2405.17308]](https://arxiv.org/abs/2405.17308](https://arxiv.org/abs/2405.17308))
