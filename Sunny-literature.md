@@ -2,6 +2,8 @@ _Add your paper here! There will be an "Edit" button on the top-right once you l
 
 # Methods
 
+If you use advanced features of Sunny, please consider citing our relevant methodological papers:
+
 * H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)].
 
 * D. Dahlbom, H. Zhang, C. Miles, X. Bai, C. D. Batista, K. Barros, *Geometric integration of classical spin dynamics via a mean-field Schrödinger equation*, Phys. Rev. B **106**, 054423 (2022) [[arXiv:2204.07563](https://arxiv.org/abs/2204.07563)].
