@@ -1,8 +1,6 @@
-_Add your paper here! There will be an "Edit" button on the top-right once you log into Github._ 
-
 # Methods
 
-If you use advanced features of Sunny, please cite the relevant methodological papers:
+If you use advanced features of Sunny, please consider citing the relevant methods papers.
 
 * H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)].
 
@@ -19,6 +17,8 @@ Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/22
 
 
 # Applications
+
+_**Add your paper here!** There will be an "Edit" button on the top-right once you log into Github._ 
 
 * X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
 
