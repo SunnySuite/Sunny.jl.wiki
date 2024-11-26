@@ -13,7 +13,7 @@ Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/22
 
 * D. Dahlbom, D. Brooks, M. S. Wilson, S. Chi, A. I. Kolesnikov, M. B. Stone, H. Cao, Y.-W. Li, K. Barros, M. Mourigal, C.D. Batista, X. Bai, *Quantum to classical crossover in generalized spin systems -- the temperature-dependent spin dynamics of FeI2*, Phys. Rev. B **109**, 014427 [[arXiv:2310.19905](https://doi.org/10.48550/arXiv.2310.19905)].
 
-* H. Lane, H. Zhang, D. Dahlbom, S. Quinn, R. D. Somma, M. Martin, C. D. Batista, K. Barros, *Kernel Polynomial Method for Linear Spin Wave Theory*, Preprint available [[arXiv:2312.08349](https://arxiv.org/abs/2312.08349)].
+* H. Lane, H. Zhang, D. Dahlbom, S. Quinn, R. D. Somma, M. Martin, C. D. Batista, K. Barros, *Kernel Polynomial Method for Linear Spin Wave Theory*, SciPost Phys. **17**, 145 (2024) [[arXiv:2312.08349](https://arxiv.org/abs/2312.08349)].
 
 
 # Applications
