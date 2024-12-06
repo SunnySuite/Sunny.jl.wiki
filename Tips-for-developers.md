@@ -76,7 +76,6 @@ Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 
 * Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
 * `minimize_energy!` should require a number of iterations.
-* If only a spacegroup number is provided, require symmetry ops from standard spacegroup setting (ITC).
 
 ## Docs for older versions
 
