@@ -72,10 +72,9 @@ Co-authored-by: AlinNiraula <156613755+AlinNiraula@users.noreply.github.com>
 Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 ```
 
-## Planned breaking change
+## Planned breaking changes
 
 * Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
-* `minimize_energy!` should require a number of iterations.
 
 ## Docs for older versions
 
