@@ -2,7 +2,7 @@ The Sunny package is accessed through the [Julia](https://julialang.org/) progra
 
 ## Julia basics
 
-Download [`juliaup`](https://github.com/JuliaLang/juliaup) from the Windows store [here](https://www.microsoft.com/store/apps/9NJNWW8PVKMN), or in the Mac/Unix terminal via the command
+Download [`juliaup`](https://github.com/JuliaLang/juliaup) from the [Windows store](https://www.microsoft.com/store/apps/9NJNWW8PVKMN), or in the Mac/Unix terminal via the command
 ```
 curl -fsSL https://install.julialang.org | sh
 ```
