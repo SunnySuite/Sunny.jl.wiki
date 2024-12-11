@@ -17,7 +17,7 @@ Now you can execute the `julia` command from a terminal (or a Windows start-menu
   (_)     | (_) (_)    |
    _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
   | | | | | | |/ _` |  |
-  | | |_| | | | (_| |  |  Version 1.10.5 (2024-08-27)
+  | | |_| | | | (_| |  |  Version 1.11.2 (2024-12-01)
  _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org/ release
 |__/                   |
 
