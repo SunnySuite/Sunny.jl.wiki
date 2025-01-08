@@ -55,3 +55,5 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * H. Lane, M. Mourigal, *Thermally-induced mimicry of quantum cluster excitations and implications for the magnetic transition in FePX3*, [[arXiv:2405.17308]](https://arxiv.org/abs/2405.17308)
 
 * G. D. A. Wood, J. R. Stewart, D. A. Mayoh, J. A. M. Paddison, J. Bouaziz, S. M. Tobin, O. A. Petrenko, M. R. Lees, P. Manuel, J. B. Staunton and G. Balakrishnan *A Magnon Band Analysis of GdRu2Si2 in the Field-Polarized State*, [[arXiv:2501.01201]](https://arxiv.org/abs/2501.01201)
+
+* H. Lane, K. Barros, M. Mourigal, *Classical signatures of quenched and thermal disorder in the dynamics of correlated spin systems*, [[[arXiv:2501.03980]](https://arxiv.org/abs/2501.03980)
