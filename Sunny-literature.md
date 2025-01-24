@@ -1,6 +1,12 @@
+# Primary Reference
+
+Please cite this paper if you use Sunny in your research:
+
+* D. Dahlbom, H. Zhang, C. Miles, S. Quinn, A. Niraula, B. Thipe, M. Wilson, S. Matin, H. Mankad, S. Hahn, D. Pajerowski, S. Johnston, Z. Wang, H. Lane, Y. W. Li, X. Bai, M. Mourigal, C. D. Batista, K. Barros, *Sunny.jl: A Julia Package for Spin Dynamics* [[arXiv:2501.13095](https://arxiv.org/abs/2501.13095)].
+
 # Methods
 
-If you use advanced features of Sunny, please consider citing the relevant methods papers.
+These methodology papers underly the advanced features of Sunny:
 
 * H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)].
 
