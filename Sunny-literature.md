@@ -26,6 +26,8 @@ Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/22
 
 _**Add your paper here!** There will be an "Edit" button on the top-right once you log into Github._ 
 
+* Cornaglia, P. S., Chinellato, L. M., & Batista, C. D. (2024). Quasicrystalline chiral soliton lattices in a Fibonacci helimagnet. Physical Review B, 110(5), 054430.
+
 * X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
 
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, *Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7*,
