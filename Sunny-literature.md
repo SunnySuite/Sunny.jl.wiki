@@ -4,6 +4,22 @@ Please cite this paper if you use Sunny in your research:
 
 * D. Dahlbom, H. Zhang, C. Miles, S. Quinn, A. Niraula, B. Thipe, M. Wilson, S. Matin, H. Mankad, S. Hahn, D. Pajerowski, S. Johnston, Z. Wang, H. Lane, Y. W. Li, X. Bai, M. Mourigal, C. D. Batista, K. Barros, *Sunny.jl: A Julia Package for Spin Dynamics* [[arXiv:2501.13095](https://arxiv.org/abs/2501.13095)].
 
+
+<details>
+<summary>Bibtex entry</summary>
+
+```
+@article{Sunny2025,
+  title={Sunny.jl: A Julia Package for Spin Dynamics},
+  author={Dahlbom, David and Zhang, Hao and Miles, Cole and Quinn, Sam and Niraula, Alin and Thipe, Bhushan and Wilson, Matthew and Matin, Sakib and Mankad, Het and Hahn, Steven and Pajerowski, Daniel and Johnston, Steve and Wang, Zhentao and Lane, Harry and Li, Ying Wai and Bai, Xiaojian and Mourigal, Martin and Batista, Cristian D. and Barros, Kipton},
+  year={2025},
+  arxivPrefix = {arXiv},
+  eprint = {2501.13095v2},
+  primaryClass = {quant-ph},
+}
+```
+</details>
+
 # Methods
 
 These methodology papers underly the advanced features of Sunny:
