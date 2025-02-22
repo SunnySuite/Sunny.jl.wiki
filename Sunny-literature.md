@@ -81,3 +81,5 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * G. D. A. Wood, J. R. Stewart, D. A. Mayoh, J. A. M. Paddison, J. Bouaziz, S. M. Tobin, O. A. Petrenko, M. R. Lees, P. Manuel, J. B. Staunton and G. Balakrishnan *A Magnon Band Analysis of GdRu2Si2 in the Field-Polarized State*, [[arXiv:2501.01201]](https://arxiv.org/abs/2501.01201)
 
 * H. Lane, K. Barros, M. Mourigal, *Classical signatures of quenched and thermal disorder in the dynamics of correlated spin systems*, [[arXiv:2501.03980]](https://arxiv.org/abs/2501.03980)
+
+* C. Kim, O. Vilella, Y. Lee, P. Park, Y. An, W. Cho, M. B. Stone, A. I. Kolesnikov, S. Asai, S. Itoh, T. Masuda, S. Matin, S. Kim, S. -J. Kim, M. Mourigal, J. -G. Park, *Higher-order skyrmion crystal in van der Waals Kitaev triangular antiferromagnetic NiI2*, [[arXiv:2502.14167]](https://arxiv.org/abs/2502.14167)
