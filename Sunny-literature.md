@@ -42,8 +42,6 @@ Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/22
 
 _**Add your paper here!** There will be an "Edit" button on the top-right once you log into Github._ 
 
-* Cornaglia, P. S., Chinellato, L. M., & Batista, C. D. (2024). Quasicrystalline chiral soliton lattices in a Fibonacci helimagnet. Physical Review B, 110(5), 054430.
-
 * X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
 
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, *Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7*,
@@ -73,6 +71,8 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * P. Park, G. Sala, D. M. Pajerowski, A. F. May, J. A. Kolopus, D. Dahlbom, M. B. Stone, G. B. Halász and A. D. Christianson, *Quantum and classical spin dynamics across temperature scales in the S = 1/2 Heisenberg antiferromagnet*, Phys. Rev. Research **6** (3), 033184 (2024) [[arxiv:2405.08897]](https://arxiv.org/abs/2405.08897)
 
 * P. Park, E. A. Ghioldi, A. F. May, J. A. Kolopus, A. A. Podlesnyak, J. A. M. Paddison, C. D. Batista, A. E. Trumper, L. O. Manuel, M. B. Stone, G. B. Halász and A. D. Christianson, *Anomalous continuum scattering and higher-order van Hove singularity in the strongly anisotropic S = 1/2 triangular lattice antiferromagnet*, Nature Communications **15**, 7264 (2024) [[arXiv:2403.03210]](https://arxiv.org/abs/2403.03210)
+
+* P. S. Cornaglia, L. M. Chinellato and C. D. Batista, *Quasicrystalline chiral soliton lattices in a Fibonacci helimagnet*, Physical Review B **110**, 054430 (2024) [[arXiv:2404.13810]](https://arxiv.org/abs/2404.13810)
 
 * P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Contrasting dynamical properties of single-Q and triple-Q magnetic orderings in a triangular lattice antiferromagnet*, [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
 
