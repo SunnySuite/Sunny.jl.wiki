@@ -42,10 +42,16 @@ Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/22
 
 _**Add your paper here!** There will be an "Edit" button on the top-right once you log into Github._ 
 
+**2021**
+
 * X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
+
+**2022**
 
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, *Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7*,
 Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
+
+**2023**
 
 * H. Zhang, Z. Wang, D. Dahlbom, K. Barros, C. D. Batista, *CP2 Skyrmions and Skyrmion Crystals in Realistic Quantum Magnets*, Nature Communications **14**, 3626 (2023)[[arXiv:2203.15248](https://arxiv.org/abs/2203.15248)].
 
@@ -60,9 +66,11 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * P. Park et al., *Tetrahedral triple-Q magnetic ordering and large spontaneous Hall conductivity in the metallic triangular antiferromagnet Co1/3TaS2*, Nature Communications **14**, 8346 (2023) [[arXiv:2303.03760]](https://arxiv.org/abs/2303.03760)
 
+**2024**
+
 * J. Nagl et al., *Excitation Spectrum and Spin Hamiltonian of the Frustrated Quantum Ising Magnet Pr3BWO9*, Phys. Rev. Research **6**, 023267 (2024) [[arXiv:2402.14107]](https://arxiv.org/abs/2402.14107)
 
-* H. Zhang, S.-Z. Lin, *Multipolar Skyrmion Crystals in Non-Kramers Doublet Systems* [[arXiv:2404.14404]](https://arxiv.org/abs/2404.14404)
+* H. Zhang, S.-Z. Lin, *Multipolar Skyrmion Crystals in Non-Kramers Doublet Systems*, Phys. Rev. Lett. **133**, 196702 (2024) [[arXiv:2404.14404]](https://arxiv.org/abs/2404.14404)
 
 * J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, *Cubic Double Perovskites Host Noncoplanar Spin Textures*, npj Quantum Materials **9** (1), 48 (2024). [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 
@@ -75,6 +83,8 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * P. S. Cornaglia, L. M. Chinellato and C. D. Batista, *Quasicrystalline chiral soliton lattices in a Fibonacci helimagnet*, Physical Review B **110**, 054430 (2024) [[arXiv:2404.13810]](https://arxiv.org/abs/2404.13810)
 
 * D. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315)
+
+**2025**
 
 * P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Contrasting dynamical properties of single-Q and triple-Q magnetic orderings in a triangular lattice antiferromagnet*, [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
 
