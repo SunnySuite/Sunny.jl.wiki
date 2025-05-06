@@ -74,7 +74,7 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * P. S. Cornaglia, L. M. Chinellato and C. D. Batista, *Quasicrystalline chiral soliton lattices in a Fibonacci helimagnet*, Physical Review B **110**, 054430 (2024) [[arXiv:2404.13810]](https://arxiv.org/abs/2404.13810)
 
-* D. A. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315)
+* D. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315)
 
 * P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Contrasting dynamical properties of single-Q and triple-Q magnetic orderings in a triangular lattice antiferromagnet*, [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
 
