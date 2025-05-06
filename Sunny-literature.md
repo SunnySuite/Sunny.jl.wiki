@@ -56,15 +56,15 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * C. Kim, S. Kim, P. Park, T. Kim, J. Jeong, S. Ohira-Kawamura, N. Murai, K. Nakajima, A. L. Chernyshev, M. Mourigal, S.-J. Kim, J.-G. Park, *Bond-dependent anisotropy and magnon breakdown in cobalt Kitaev triangular antiferromagnet*, Nature Physics **19** (11), 1624-1629 (2023) [[arXiv:2304.13236]](https://arxiv.org/abs/2304.13236)
 
-* J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, *Cubic Double Perovskites Host Noncoplanar Spin Textures*, npj Quantum Materials **9** (1), 48 (2024). [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
-
 * A. Scheie, P. Park, J. W. Villanova, G. E. Granroth, C. L. Sarkis, Hao Zhang, M. B. Stone, J.-G. Park, S. Okamoto, T. Berlijn, and D. A. Tennant, *Spin wave Hamiltonian and anomalous scattering in NiPS3*, Phys. Rev. B **108**, 104402 (2023) [[arXiv:2302.07242]](https://arxiv.org/abs/2302.07242)
 
 * P. Park et al., *Tetrahedral triple-Q magnetic ordering and large spontaneous Hall conductivity in the metallic triangular antiferromagnet Co1/3TaS2*, Nature Communications **14**, 8346 (2023) [[arXiv:2303.03760]](https://arxiv.org/abs/2303.03760)
 
-* J. Nagl et al., *Excitation Spectrum and Spin Hamiltonian of the Frustrated Quantum Ising Magnet Pr3BWO9* [[arXiv:2402.14107]](https://arxiv.org/abs/2402.14107)
+* J. Nagl et al., *Excitation Spectrum and Spin Hamiltonian of the Frustrated Quantum Ising Magnet Pr3BWO9*, Phys. Rev. Research **6**, 023267 (2024) [[arXiv:2402.14107]](https://arxiv.org/abs/2402.14107)
 
 * H. Zhang, S.-Z. Lin, *Multipolar Skyrmion Crystals in Non-Kramers Doublet Systems* [[arXiv:2404.14404]](https://arxiv.org/abs/2404.14404)
+
+* J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, *Cubic Double Perovskites Host Noncoplanar Spin Textures*, npj Quantum Materials **9** (1), 48 (2024). [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
 
 * W. Na, P. Park, S. Oh, J. Kim, A. Scheie, D. A. Tennant, H. C. Lee, J.-G. Park and H. Cheong, *Direct Observation and Analysis of Low-Energy Magnons with Raman Spectroscopy in Atomically Thin NiPS3*, ACS Nano **18** (31), 20482-20492 (2024) [[arxiv:2407.20480]](https://arxiv.org/abs/2407.20480)
 
