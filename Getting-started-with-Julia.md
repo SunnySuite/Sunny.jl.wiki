@@ -46,9 +46,9 @@ For VSCode on Windows, choose the "User Installer", which is available from the 
 At some institutions, you may need to set environment variables so that Julia can connect to the internet through a proxy.
 
 <details>
-<summary>Instructions for LANL</summary>
+<summary>Example proxy configuration</summary>
 
-From the terminal, set the following environment variables:
+For example, set the following environment variables in the terminal:
 ```
 export http_proxy=http://proxyout.lanl.gov:8080
 export https_proxy=http://proxyout.lanl.gov:8080
