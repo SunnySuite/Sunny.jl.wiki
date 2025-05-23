@@ -29,7 +29,7 @@ The current core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Q
 
 Sunny users and developers communicate on Slack. Please join us using [this link](https://join.slack.com/t/sunny-users/shared_invite/zt-1otxwwko6-LzPtp7Fazkjx2XEqfgKqtA).
 
-## Broader community
+## Meetings
 
 ### 2024 Oak Ridge workshop
 
