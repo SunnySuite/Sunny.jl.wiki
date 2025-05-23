@@ -25,6 +25,10 @@ If you have contributed significantly to Sunny, please remind us and we'll add y
 
 The current core maintainers of Sunny are David Dahlbom and Kipton Barros. Sam Quinn added many features for intensities calculations, and contributed to optimization. Cole Miles wrote the first version of Sunny. Matt Wilson developed Monte Carlo samplers and visualization tools. Sakib Matin developed model fitting tools. Hao Zhang and Zhentao Wang developed the linear spin wave theory module. Harry Lane developed features related to LSWT and the KPM module. Harry and Bhushan Thipe ported the SpinW examples. Alin Niraula and Xiaojian Bai developed the spiral LSWT module. Xiaojian also developed tests and helped design the user interface. Daniel Pajerowski leads community outreach and guides facility integration. Many others have made important contributions. The informal project leadership team includes Kipton Barros (LANL, methods and coding), Cristian Batista (UTK, theory) and Martin Mourigal (GATech, applications).
 
+## Discussion on Slack
+
+Sunny users and developers communicate on Slack. Please join us using [this link](https://join.slack.com/t/sunny-users/shared_invite/zt-1otxwwko6-LzPtp7Fazkjx2XEqfgKqtA).
+
 ## Broader community
 
 ### 2024 Oak Ridge workshop
