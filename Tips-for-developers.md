@@ -107,6 +107,7 @@ Add a remote, e.g.,
 ```
 git remote add lzr https://github.com/Lazersmoke/Sunny.jl.git
 git remote add haophys https://github.com/Hao-Phys/Sunny.jl.git
+git remote add qntstv https://github.com/quantumsteve/Sunny.jl.git
 ```
 
 Remove a remote, e.g.,
