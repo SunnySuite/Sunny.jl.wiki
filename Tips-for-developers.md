@@ -31,9 +31,9 @@ Click on the green check on the line with the last commit info. This brings up a
 
 ### Temporary environments
 
-It can be convenient to have an environment with different package versions, e.g.
+For testing, it can be convenient to have an environment with different package versions, e.g. release versions,
 ```
-activate @sunny-stable
+activate @release
 add Sunny, GLMakie
 ```
 
