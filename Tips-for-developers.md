@@ -81,15 +81,10 @@ Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 
 ## Docs for older versions
 
-For Sunny versions 0.4.3 and later, JuliaHub hosts historical documentation builds:
-https://docs.juliahub.com/Sunny/atBCQ/
-
-The is a dropdown on the bottom left of the page allowing to select the desired Sunny version.
-
-For Sunny versions _prior_ to 0.4.3, we can give users these instructions:
+Github hosts docs for Sunny v0.5 and later. Earlier docs can be built manually,
 
 ```
-] add Sunny@0.3.0
+] add Sunny@0.4.0
 
 # From Julia
 using Sunny
