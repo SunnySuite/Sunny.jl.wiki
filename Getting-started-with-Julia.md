@@ -149,21 +149,23 @@ Another way to load Jupyter notebooks is through the more traditional web interf
 
 # Advanced features for code development
 
-The previous sections are fully sufficient for running and modifying the Sunny examples. Later, you may want to write more involved Julia programs, or experiment with changes to Sunny itself. This section describes how to set up Julia for code development.
+This section describes how to set up Julia for code development, allowing changes to the Sunny package itself.
 
-## Julia development with Revise.jl
+## Modifying package source code
 
-A very important package for Julia code development is [Revise](https://timholy.github.io/Revise.jl/stable/):
+Julia makes it easy to experiment with changes to any package. For example,
+
 ```
-pkg> add Revise
+pkg> dev Sunny
 ```
 
-Revise allows a running Julia process to dynamically pick up changes to package source code (i.e., update function behaviors) without requiring a restart. This is very convenient for rapid iteration -- one can avoid most of the wait times associated with reloading (and recompiling) packages.
+will download the Sunny source code into the local directory `~/.julia/dev/Sunny/`. With [Revise.jl](#code-reloading-with-revise), any modifications to these sources will be immediately picked up by a running Julia process. All code changes are [tracked in Git](#revision-control-with-git) and can easily be undone. Use `add Sunny` to go back to the latest release version of Sunny.
+
+## Code reloading with Revise.jl
+
+[Revise.jl](https://timholy.github.io/Revise.jl/stable/) is crucial for package development. It allows a running Julia process to pick up source code changes in seconds, without requiring a restart. This avoids almost all the wait time associated with full package recompilation.
 
 Enable Revise by default in every Julia session by [following the instructions here](https://timholy.github.io/Revise.jl/stable/config/).
-
-Revise works great for redefining function definitions, but has [some limitations](https://timholy.github.io/Revise.jl/stable/limitations/). In particular, Revise does _not_ support redefining `struct` datatypes. If a `struct` is modified, then Julia must be restarted.
-
 ## The Julia extension in VSCode
 
 [VSCode](https://code.visualstudio.com/) is a powerful text editor, and hosts the official [Julia development environment](https://www.julia-vscode.org/).
@@ -190,16 +192,7 @@ julia> @edit sort([3, 2, 1])
 ```
 will open the definition of the `sort` function in the VSCode editor. The `@edit` macro is defined in the [`InteractiveUtils` module](https://docs.julialang.org/en/v1/stdlib/InteractiveUtils/). Browse around these docs to see what else is availabe.
 
-## Developing the Sunny source code
-
-Julia makes it easy to experiment with changes to any package.
-
-```
-pkg> dev Sunny
-```
-
-This will download (more specifically, `git clone`) the source code for Sunny into the local directory `~/.julia/dev/Sunny/`. If you've installed Revise, modifications to the files here will be immediately picked up by a running Julia process. To go back to the release version of Sunny, use `add Sunny`.
-
+## Revision control with Git
 
 The [Git version control system](https://git-scm.com/) makes it easy to track changes to a codebase. A full introduction to Git is beyond the scope of this document, but here are some basics. Open a terminal in the `~/.julia/dev/Sunny/` directory and type `git status`. You should see that the directory is free of changes, i.e., "clean". Try modifying some source file. Now `git status` will show name of the file that was changed. Type `git diff` to see the specific changes made. You can revert these changes with the command `git checkout <filename>`. Other useful commands include `git add <filenames>` and `git commit`, which will enter changes into the database (repository) of tracked changes (commits). `git log` will show a history of commits. The commands `git pull` and `git push` will download and upload, respectively, from the "origin" repository (in this case, the one hosted on Github). If you actually try this, you will likely find that `git push` reports an error stating that you don't have write access to the main Sunny repository. The recommend workflow is to [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) Sunny on Github. The forked version can be checked out using `pkg> dev <GithubURL>`. Changes in a fork can be considered for incorporation into Sunny using a [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/).
 
