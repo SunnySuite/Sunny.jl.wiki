@@ -163,7 +163,7 @@ will download the Sunny source code into the local directory `~/.julia/dev/Sunny
 
 ## Code reloading with Revise.jl
 
-[Revise.jl](https://timholy.github.io/Revise.jl/stable/) is crucial for package development. It allows a running Julia process to pick up source code changes in seconds, without requiring a restart. This avoids almost all the wait time associated with full package recompilation.
+[Revise.jl](https://timholy.github.io/Revise.jl/stable/) allows a running Julia process to pick up source code changes in seconds, without requiring a restart. This avoids almost all the wait time associated with full package recompilation.
 
 Enable Revise by default in every Julia session by [following the instructions here](https://timholy.github.io/Revise.jl/stable/config/).
 ## The Julia extension in VSCode
