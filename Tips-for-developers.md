@@ -76,7 +76,6 @@ Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 
 * Rename "Versions" to "Changelog"
 * https://github.com/SunnySuite/Sunny.jl/issues/362
-* https://github.com/SunnySuite/Sunny.jl/issues/384
 * https://github.com/SunnySuite/Sunny.jl/issues/402
 * (Maybe) rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
 
