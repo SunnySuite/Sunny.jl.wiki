@@ -77,6 +77,7 @@ Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 * https://github.com/SunnySuite/Sunny.jl/issues/362
 * https://github.com/SunnySuite/Sunny.jl/issues/402
 * (Maybe) rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
+* (Maybe) rename `SpinWaveTheoryKPM` -> `SpinWaveTheoryKrylov`. This might want to wait until we publish a Lanczos follow-up to [arXiv:2312.08349](https://arxiv.org/abs/2312.08349).
 
 ## Docs for older versions
 
