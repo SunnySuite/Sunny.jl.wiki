@@ -35,7 +35,7 @@ Sunny users and developers communicate on Slack. Please join us using [this link
 
 [Analyzing Neutron Scattering Magnetic Data with Sunny.jl](https://conference.sns.gov/event/452/)
 
-<img src="https://github.com/user-attachments/assets/53ff1889-cfba-417f-bcfd-be4ed61ddb47" alt="Group image" height="500">
+<img src="https://github.com/user-attachments/assets/53ff1889-cfba-417f-bcfd-be4ed61ddb47" alt="Group image" width="600">
 
 ### 2024 Los Alamos workshop
 
