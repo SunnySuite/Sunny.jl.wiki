@@ -101,3 +101,5 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * C. Kim, S. Rathi, N. Zhang, A. Seth, N. V. Simonov, A. Rutherford, L. Chen, H. Zhou, C. Peng, M. Xu, W. Xie, A. D. Vira, M. Tian, M. Ozerov, I. Kimchi, M. Mourigal, D. Smirnov, Z. Jiang, *Sharp spectroscopic fingerprints of disorder in an incompressible magnetic state*, [[arXiv:2506.08112]](https://arxiv.org/abs/2506.08112)
 
 * Zhu, M., Chinellato, L.M., Romerio, V., Murai, N., Ohira-Kawamura, S., Balz, C., Yan, Z., Gvasaliya, S., Kato, Y., Batista, C.D. and Zheludev, A. *Wannier states and spin supersolid physics in the triangular antiferromagnet K2Co(SeO3)2*. npj Quantum Mater. 10, 74 (2025), [[arXiv:2412.19693]](https://arxiv.org/abs/2412.19693) 
+
+* C. Dhital, C. Kim, B. Wilson, R. Rai, M. Stone, D. Pajerowski, Y. Hao, R. G. -Hernandez, J. G. Sanchez, E. S. Choi, J. Bacsa, M. Mourigal, *Canted magnetism, spin interactions, and anisotropic magnetodielectric response in CoTeMoO6*, [[Phys. Rev. Materials 9, 104412]](https://doi.org/10.1103/vqnq-rb68)
