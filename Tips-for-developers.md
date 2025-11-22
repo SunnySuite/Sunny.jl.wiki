@@ -72,12 +72,13 @@ Co-authored-by: AlinNiraula <156613755+AlinNiraula@users.noreply.github.com>
 Co-authored-by: BhushanThipe <89914666+0ParadoX1@users.noreply.github.com>
 ```
 
-## Planned breaking changes
+## Possible breaking changes
 
-* https://github.com/SunnySuite/Sunny.jl/issues/362
-* https://github.com/SunnySuite/Sunny.jl/issues/402
-* (Maybe) rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N).
-* (Maybe) rename `SpinWaveTheoryKPM` -> `SpinWaveTheoryKrylov`. This might want to wait until we publish a Lanczos follow-up to [arXiv:2312.08349](https://arxiv.org/abs/2312.08349).
+These ideas were considered, but have pros and cons.
+
+* Move `kT` specification to the calculator object construction. Discussed in [#362](https://github.com/SunnySuite/Sunny.jl/issues/362).
+* Rescale LL damping $\lambda \to \lambda / S$ for consistency with SU(N). This becomes a non-trivial change when considering site-dependent spin magnitude.
+* Rename `SpinWaveTheoryKPM` -> `SpinWaveTheoryKrylov`. Perhaps it should wait for a Lanczos follow-up to [arXiv:2312.08349](https://arxiv.org/abs/2312.08349).
 
 ## Docs for older versions
 
