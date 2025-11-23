@@ -159,7 +159,7 @@ Julia makes it easy to experiment with changes to any package. For example,
 pkg> dev Sunny
 ```
 
-will download the Sunny source code into the local directory `~/.julia/dev/Sunny/`. All code changes are [tracked in Git](#revision-control-with-git) and can easily be undone. Use `add Sunny` to go back to the latest release version of Sunny.
+will download the Sunny source code into the local directory `~/.julia/dev/Sunny/`. All code changes are [tracked in Git](#revision-control-with-git) and can easily be undone. Test package changes with `test Sunny` or in the interactive VSCode testing panel (preferred). Use `add Sunny` to go back to the latest release version of Sunny.
 
 ## Code reloading with Revise.jl
 
