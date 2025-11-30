@@ -23,9 +23,9 @@ We're using TagBot, so [the steps are simple](https://github.com/JuliaRegistries
 
 Release notes:
 
-## Breaking changes
+**Breaking changes** in this release.
 
-- arbitrary markdown
+* arbitrary markdown
 ```
 
 For this to work, you must be a _public_ member or owner of the SunnySuite org. See [Github instructions to change user visibility](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership#changing-the-visibility-of-your-organization-membership).
