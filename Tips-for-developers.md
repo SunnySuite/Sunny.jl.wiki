@@ -17,9 +17,16 @@ Github actions will build and host docs for each PR in progress. To find the lin
 We're using TagBot, so [the steps are simple](https://github.com/JuliaRegistries/Registrator.jl#triggering-new-releases-from-the-main-branch-via-the-github-app):
 
 * Review changes and mark the release date in `docs/src/versions.md`.
-* Open the latest commit on github and add a comment, `@JuliaRegistrator register`. TagBot will respond with a comment on that same commit.
+* Open the latest commit on github and add a comment as below. TagBot will respond and a new version should appear on JuliaHub in 15 minutes.
+```
+@JuliaRegistrator register
 
-New version should appear on JuliaHub in 15 minutes.
+Release notes:
+
+## Breaking changes
+
+- arbitrary markdown
+```
 
 For this to work, you must be a _public_ member or owner of the SunnySuite org. See [Github instructions to change user visibility](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership#changing-the-visibility-of-your-organization-membership).
 
