@@ -12,16 +12,15 @@ This will provide the latest Julia compiler at the time of installation. Later, 
 Now you can execute the `julia` command from a terminal (or a Windows start-menu shortcut). It should bring up a prompt like this:
 
 ```
-               _
    _       _ _(_)_     |  Documentation: https://docs.julialang.org
   (_)     | (_) (_)    |
    _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
   | | | | | | |/ _` |  |
-  | | |_| | | | (_| |  |  Version 1.11.2 (2024-12-01)
- _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org/ release
+  | | |_| | | | (_| |  |  Version 1.12.2 (2025-11-20)
+ _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org release
 |__/                   |
 
-julia> 
+julia>
 ```
 
 This allows for interactive code evaluation, e.g.,
@@ -93,7 +92,7 @@ pkg> update
 
 Updates to Sunny will sometimes introduce breaking changes. To downgrade to any [previous Sunny release](https://sunnysuite.github.io/Sunny.jl/dev/versions.html), you can employ an explicit version number, e.g.,
 ```
-pkg> add Sunny@0.7
+pkg> add Sunny@0.8
 ```
 
 Type `help` to learn more about package mode. Use the [Backspace] key to return to the `julia>` prompt.
