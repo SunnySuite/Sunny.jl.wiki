@@ -96,9 +96,9 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * C. Kim, O. Vilella, Y. Lee, P. Park, Y. An, W. Cho, M. B. Stone, A. I. Kolesnikov, Y. Hao, S. Asai, S. Itoh, T. Masuda, S. Matin, S. Kim, S. -J. Kim, M. Mourigal, J. -G. Park, *Kitaev interaction and proximate higher-order skyrmion crystal in the triangular lattice van der Waals antiferromagnet NiI2*, [[arXiv:2502.14167]](https://arxiv.org/abs/2502.14167)
 
-* C. Kim and M. Mourigal, *Emulation of quantum correlations by classical dynamics in a spin-1/2 Heisenberg chain*, [[arXiv:2503.19975]](https://arxiv.org/abs/2503.19975)
+* C. Kim and M. Mourigal, *Emulation of quantum correlations by classical dynamics in a spin-1/2 Heisenberg chain*, Physical Review B **112**, 214437 (2025), [[arXiv:2503.19975]](https://arxiv.org/abs/2503.19975)
 
-* C. Kim, S. Rathi, N. Zhang, A. Seth, N. V. Simonov, A. Rutherford, L. Chen, H. Zhou, C. Peng, M. Xu, W. Xie, A. D. Vira, M. Tian, M. Ozerov, I. Kimchi, M. Mourigal, D. Smirnov, Z. Jiang, *Sharp spectroscopic fingerprints of disorder in an incompressible magnetic state*, [[arXiv:2506.08112]](https://arxiv.org/abs/2506.08112)
+* C. Kim, S. Rathi, N. Zhang, A. Seth, N. V. Simonov, A. Rutherford, L. Chen, H. Zhou, C. Peng, M. Xu, W. Xie, A. D. Vira, M. Tian, M. Ozerov, I. Kimchi, M. Mourigal, D. Smirnov, Z. Jiang, *Sharp spectroscopic fingerprints of disorder in an incompressible magnetic state*, Nature Commnunications (2025), [[arXiv:2506.08112]](https://arxiv.org/abs/2506.08112)
 
 * Zhu, M., Chinellato, L.M., Romerio, V., Murai, N., Ohira-Kawamura, S., Balz, C., Yan, Z., Gvasaliya, S., Kato, Y., Batista, C.D. and Zheludev, A. *Wannier states and spin supersolid physics in the triangular antiferromagnet K2Co(SeO3)2*. npj Quantum Mater. 10, 74 (2025), [[arXiv:2412.19693]](https://arxiv.org/abs/2412.19693) 
 
