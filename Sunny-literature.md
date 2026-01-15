@@ -86,15 +86,15 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 **2025**
 
-* P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Contrasting dynamical properties of single-Q and triple-Q magnetic orderings in a triangular lattice antiferromagnet*, [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
+* P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Spin Dynamics of Triple-𝐐 Magnetic Orderings in a Triangular Lattice: Implications for Multi-Q Orderings in General Two-Dimensional Lattices*, Phys. Rev. X **15**, 031032 (2025) [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
 
 * H. Lane, M. Mourigal, *Thermally-induced mimicry of quantum cluster excitations and implications for the magnetic transition in FePSe3*, Physical Review B **111**, 174446 (2025) [[arXiv:2405.17308]](https://arxiv.org/abs/2405.17308)
 
 * G. D. A. Wood, J. R. Stewart, D. A. Mayoh, J. A. M. Paddison, J. Bouaziz, S. M. Tobin, O. A. Petrenko, M. R. Lees, P. Manuel, J. B. Staunton and G. Balakrishnan *A Magnon Band Analysis of GdRu2Si2 in the Field-Polarized State*,  npj Quantum Materials **10**, 39 (2025) [[arXiv:2501.01201]](https://arxiv.org/abs/2501.01201)
 
-* H. Lane, K. Barros, M. Mourigal, *Classical signatures of quenched and thermal disorder in the dynamics of correlated spin systems*, [[J. Phys. Condens. Matter **37**, 265802 (2025)]](https://doi.org/10.1088/1361-648X/addd55) [[arXiv:2501.03980]](https://arxiv.org/abs/2501.03980)
+* H. Lane, K. Barros, M. Mourigal, *Classical signatures of quenched and thermal disorder in the dynamics of correlated spin systems*, J. Phys. Condens. Matter **37**, 265802 (2025) [[arXiv:2501.03980]](https://arxiv.org/abs/2501.03980)
 
-* C. Kim and M. Mourigal, *Emulation of quantum correlations by classical dynamics in a spin-1/2 Heisenberg chain*, [[Physical Review B **112**, 214437 (2025)]](https://doi.org/10.1103/yvvg-cg2f), [[arXiv:2503.19975]](https://arxiv.org/abs/2503.19975)
+* C. Kim and M. Mourigal, *Emulation of quantum correlations by classical dynamics in a spin-1/2 Heisenberg chain*, Physical Review B **112**, 214437 (2025), [[arXiv:2503.19975]](https://arxiv.org/abs/2503.19975)
 
 * C. Kim, S. Rathi, N. Zhang, A. Seth, N. V. Simonov, A. Rutherford, L. Chen, H. Zhou, C. Peng, M. Xu, W. Xie, A. D. Vira, M. Tian, M. Ozerov, I. Kimchi, M. Mourigal, D. Smirnov, Z. Jiang, *Sharp spectroscopic fingerprints of disorder in an incompressible magnetic state*, Nature Communications (2025), [[arXiv:2506.08112]](https://arxiv.org/abs/2506.08112)
 
