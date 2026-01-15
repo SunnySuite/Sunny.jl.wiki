@@ -92,14 +92,16 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * G. D. A. Wood, J. R. Stewart, D. A. Mayoh, J. A. M. Paddison, J. Bouaziz, S. M. Tobin, O. A. Petrenko, M. R. Lees, P. Manuel, J. B. Staunton and G. Balakrishnan *A Magnon Band Analysis of GdRu2Si2 in the Field-Polarized State*,  npj Quantum Materials **10**, 39 (2025) [[arXiv:2501.01201]](https://arxiv.org/abs/2501.01201)
 
-* H. Lane, K. Barros, M. Mourigal, *Classical signatures of quenched and thermal disorder in the dynamics of correlated spin systems*, [[arXiv:2501.03980]](https://arxiv.org/abs/2501.03980)
+* H. Lane, K. Barros, M. Mourigal, *Classical signatures of quenched and thermal disorder in the dynamics of correlated spin systems*, [[J. Phys. Condens. Matter **37**, 265802 (2025)]](https://doi.org/10.1088/1361-648X/addd55) [[arXiv:2501.03980]](https://arxiv.org/abs/2501.03980)
 
-* C. Kim, O. Vilella, Y. Lee, P. Park, Y. An, W. Cho, M. B. Stone, A. I. Kolesnikov, Y. Hao, S. Asai, S. Itoh, T. Masuda, S. Matin, S. Kim, S. -J. Kim, M. Mourigal, J. -G. Park, *Kitaev interaction and proximate higher-order skyrmion crystal in the triangular lattice van der Waals antiferromagnet NiI2*, [[arXiv:2502.14167]](https://arxiv.org/abs/2502.14167)
-
-* C. Kim and M. Mourigal, *Emulation of quantum correlations by classical dynamics in a spin-1/2 Heisenberg chain*, Physical Review B **112**, 214437 (2025), [[arXiv:2503.19975]](https://arxiv.org/abs/2503.19975)
+* C. Kim and M. Mourigal, *Emulation of quantum correlations by classical dynamics in a spin-1/2 Heisenberg chain*, [[Physical Review B **112**, 214437 (2025)]](https://doi.org/10.1103/yvvg-cg2f), [[arXiv:2503.19975]](https://arxiv.org/abs/2503.19975)
 
 * C. Kim, S. Rathi, N. Zhang, A. Seth, N. V. Simonov, A. Rutherford, L. Chen, H. Zhou, C. Peng, M. Xu, W. Xie, A. D. Vira, M. Tian, M. Ozerov, I. Kimchi, M. Mourigal, D. Smirnov, Z. Jiang, *Sharp spectroscopic fingerprints of disorder in an incompressible magnetic state*, Nature Communications (2025), [[arXiv:2506.08112]](https://arxiv.org/abs/2506.08112)
 
 * Zhu, M., Chinellato, L.M., Romerio, V., Murai, N., Ohira-Kawamura, S., Balz, C., Yan, Z., Gvasaliya, S., Kato, Y., Batista, C.D. and Zheludev, A. *Wannier states and spin supersolid physics in the triangular antiferromagnet K2Co(SeO3)2*. npj Quantum Mater. 10, 74 (2025), [[arXiv:2412.19693]](https://arxiv.org/abs/2412.19693) 
 
-* C. Dhital, C. Kim, B. Wilson, R. Rai, M. Stone, D. Pajerowski, Y. Hao, R. G. -Hernandez, J. G. Sanchez, E. S. Choi, J. Bacsa, M. Mourigal, *Canted magnetism, spin interactions, and anisotropic magnetodielectric response in CoTeMoO6*, [[Phys. Rev. Materials 9, 104412]](https://doi.org/10.1103/vqnq-rb68)
+* C. Dhital, C. Kim, B. Wilson, R. Rai, M. Stone, D. Pajerowski, Y. Hao, R. G. -Hernandez, J. G. Sanchez, E. S. Choi, J. Bacsa, M. Mourigal, *Canted magnetism, spin interactions, and anisotropic magnetodielectric response in CoTeMoO6*, [[Phys. Rev. Materials 9, 104412 (2025)]](https://doi.org/10.1103/vqnq-rb68)
+
+**2026**
+
+* C. Kim, O. Vilella, Y. Lee, P. Park, Y. An, W. Cho, M. B. Stone, A. I. Kolesnikov, Y. Hao, S. Asai, S. Itoh, T. Masuda, S. Matin, S. Kim, S. -J. Kim, M. Mourigal, J. -G. Park, *Kitaev interaction and proximate higher-order skyrmion crystal in the triangular lattice van der Waals antiferromagnet NiI2*, npj Quantum Mater. (2026) [[arXiv:2502.14167]](https://arxiv.org/abs/2502.14167)
