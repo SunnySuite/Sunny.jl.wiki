@@ -2,21 +2,25 @@
 
 Please cite this paper if you use Sunny in your research:
 
-* D. Dahlbom, H. Zhang, C. Miles, S. Quinn, A. Niraula, B. Thipe, M. Wilson, S. Matin, H. Mankad, S. Hahn, D. Pajerowski, S. Johnston, Z. Wang, H. Lane, Y. W. Li, X. Bai, M. Mourigal, C. D. Batista, K. Barros, *Sunny.jl: A Julia Package for Spin Dynamics* [[arXiv:2501.13095](https://arxiv.org/abs/2501.13095)].
+* D. Dahlbom, H. Zhang, C. Miles, S. Quinn, A. Niraula, B. Thipe, M. Wilson, S. Matin, H. Mankad, S. Hahn, D. Pajerowski, S. Johnston, Z. Wang, H. Lane, Y. W. Li, X. Bai, M. Mourigal, C. D. Batista, K. Barros, *Sunny.jl: A Julia Package for Spin Dynamics*, Journal of Open Source Software **10**, 8138 (2025) [[arXiv:2501.13095](https://arxiv.org/abs/2501.13095)].
+
+
 
 
 <details>
 <summary>Bibtex entry</summary>
 
 ```
-@article{Sunny2025,
-  title={Sunny.jl: A Julia Package for Spin Dynamics},
-  author={Dahlbom, David and Zhang, Hao and Miles, Cole and Quinn, Sam and Niraula, Alin and Thipe, Bhushan and Wilson, Matthew and Matin, Sakib and Mankad, Het and Hahn, Steven and Pajerowski, Daniel and Johnston, Steve and Wang, Zhentao and Lane, Harry and Li, Ying Wai and Bai, Xiaojian and Mourigal, Martin and Batista, Cristian D. and Barros, Kipton},
-  year={2025},
-  arxivPrefix = {arXiv},
-  eprint = {2501.13095v2},
-  primaryClass = {quant-ph},
-}
+
+@article{Sunny2025, 
+doi = {10.21105/joss.08138}, 
+url = {https://doi.org/10.21105/joss.08138}, 
+year = {2025}, 
+publisher = {The Open Journal}, 
+volume = {10}, number = {116}, pages = {8138}, 
+author = {Dahlbom, David and Zhang, Hao and Miles, Cole and Quinn, Sam and Niraula, Alin and Thipe, Bhushan and Wilson, Matthew and Matin, Sakib and Mankad, Het and Hahn, Steven and Pajerowski, Daniel and Johnston, Steve and Wang, Zhentao and Lane, Harry and Li, Ying Wai and Bai, Xiaojian and Mourigal, Martin and Batista, Cristian D. and Barros, Kipton}, 
+title = {Sunny.jl: A Julia Package for Spin Dynamics}, journal = {Journal of Open Source Software} }
+
 ```
 </details>
 
@@ -86,7 +90,7 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 **2025**
 
-* P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Spin Dynamics of Triple-𝐐 Magnetic Orderings in a Triangular Lattice: Implications for Multi-Q Orderings in General Two-Dimensional Lattices*, Phys. Rev. X **15**, 031032 (2025) [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
+* P. Park, W. Cho, C. Kim, Y. An, K. Iida, R. Kajimoto, S. Matin, S.-S. Zhang, C. D. Batista, and J.-G. Park, *Spin Dynamics of Triple-𝐐 Magnetic Orderings in a Triangular Lattice: Implications for Multi-Q Orderings in General Two-Dimensional Lattices*, Physical Review X **15**, 031032 (2025) [[arXiv:2410.02180]](https://arxiv.org/abs/2410.02180)
 
 * H. Lane, M. Mourigal, *Thermally-induced mimicry of quantum cluster excitations and implications for the magnetic transition in FePSe3*, Physical Review B **111**, 174446 (2025) [[arXiv:2405.17308]](https://arxiv.org/abs/2405.17308)
 
