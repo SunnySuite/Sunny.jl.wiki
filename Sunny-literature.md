@@ -109,3 +109,5 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 **2026**
 
 * C. Kim, O. Vilella, Y. Lee, P. Park, Y. An, W. Cho, M. B. Stone, A. I. Kolesnikov, Y. Hao, S. Asai, S. Itoh, T. Masuda, S. Matin, S. Kim, S. -J. Kim, M. Mourigal, J. -G. Park, *Kitaev interaction and proximate higher-order skyrmion crystal in the triangular lattice van der Waals antiferromagnet NiI2*, npj Quantum Materials (2026) [[arXiv:2502.14167]](https://arxiv.org/abs/2502.14167)
+
+* C. Kim and M. Mourigal, *Semiclassical Routes to the α-RuCl3 Scattering Continuum via Model Meta-Analysis*, [[arXiv:2602.10190]](https://arxiv.org/abs/2602.10190)
