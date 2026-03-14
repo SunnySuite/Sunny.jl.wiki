@@ -68,7 +68,7 @@ You may be familiar with package managers like `pip` and `anaconda` for Python. 
 At the Julia prompt, press the key `]` to enter the "package" mode:
 
 ```
-(@v1.10) pkg> 
+(@v1.12) pkg> 
 ```
 
 New packages can be added with the `add` command. To install Sunny, use:
