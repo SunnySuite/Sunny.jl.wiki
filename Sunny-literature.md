@@ -2,7 +2,7 @@
 
 Please cite this paper if you use Sunny in your research:
 
-* D. Dahlbom, H. Zhang, C. Miles, S. Quinn, A. Niraula, B. Thipe, M. Wilson, S. Matin, H. Mankad, S. Hahn, D. Pajerowski, S. Johnston, Z. Wang, H. Lane, Y. W. Li, X. Bai, M. Mourigal, C. D. Batista, K. Barros, *Sunny.jl: A Julia Package for Spin Dynamics*, Journal of Open Source Software **10**, 8138 (2025) [[arXiv:2501.13095](https://arxiv.org/abs/2501.13095)].
+* D. Dahlbom, H. Zhang, C. Miles, S. Quinn, A. Niraula, B. Thipe, M. Wilson, S. Matin, H. Mankad, S. Hahn, D. Pajerowski, S. Johnston, Z. Wang, H. Lane, Y. W. Li, X. Bai, M. Mourigal, C. D. Batista, K. Barros, *Sunny.jl: A Julia Package for Spin Dynamics*, Journal of Open Source Software **10**, 8138 (2025) [[arXiv:2501.13095](https://arxiv.org/abs/2501.13095)]
 
 
 <details>
@@ -28,20 +28,22 @@ title = {Sunny.jl: A Julia Package for Spin Dynamics}, journal = {Journal of Ope
 
 These methodology papers underly the advanced features of Sunny:
 
-* H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)].
+* H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)]
 
-* D. Dahlbom, H. Zhang, C. Miles, X. Bai, C. D. Batista, K. Barros, *Geometric integration of classical spin dynamics via a mean-field Schrödinger equation*, Phys. Rev. B **106**, 054423 (2022) [[arXiv:2204.07563](https://arxiv.org/abs/2204.07563)].
+* D. Dahlbom, H. Zhang, C. Miles, X. Bai, C. D. Batista, K. Barros, *Geometric integration of classical spin dynamics via a mean-field Schrödinger equation*, Phys. Rev. B **106**, 054423 (2022) [[arXiv:2204.07563](https://arxiv.org/abs/2204.07563)]
 
 * D. Dahlbom, C. Miles, H. Zhang, C. D. Batista, K. Barros, *Langevin dynamics of generalized spins as SU(N) coherent states*,
-Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
+Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)]
 
-* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, *Renormalized Classical Theory of Quantum Magnets*, Phys. Rev. B **112**, 134432 (2025) [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)].
+* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, *Renormalized Classical Theory of Quantum Magnets*, Phys. Rev. B **112**, 134432 (2025) [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)]
 
-* D. Dahlbom, D. Brooks, M. S. Wilson, S. Chi, A. I. Kolesnikov, M. B. Stone, H. Cao, Y.-W. Li, K. Barros, M. Mourigal, C.D. Batista, X. Bai, *Quantum to classical crossover in generalized spin systems -- the temperature-dependent spin dynamics of FeI2*, Phys. Rev. B **109**, 014427 [[arXiv:2310.19905](https://doi.org/10.48550/arXiv.2310.19905)].
+* D. Dahlbom, D. Brooks, M. S. Wilson, S. Chi, A. I. Kolesnikov, M. B. Stone, H. Cao, Y.-W. Li, K. Barros, M. Mourigal, C.D. Batista, X. Bai, *Quantum to classical crossover in generalized spin systems -- the temperature-dependent spin dynamics of FeI2*, Phys. Rev. B **109**, 014427 [[arXiv:2310.19905](https://doi.org/10.48550/arXiv.2310.19905)]
 
-* H. Lane, H. Zhang, D. Dahlbom, S. Quinn, R. D. Somma, M. Martin, C. D. Batista, K. Barros, *Kernel Polynomial Method for Linear Spin Wave Theory*, SciPost Phys. **17**, 145 (2024) [[arXiv:2312.08349](https://arxiv.org/abs/2312.08349)].
+* H. Lane, H. Zhang, D. Dahlbom, S. Quinn, R. D. Somma, M. Martin, C. D. Batista, K. Barros, *Kernel Polynomial Method for Linear Spin Wave Theory*, SciPost Phys. **17**, 145 (2024) [[arXiv:2312.08349](https://arxiv.org/abs/2312.08349)]
 
-* H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A. M. Läuchli, and C. D. Batista, *Nonperturbative Semiclassical Spin Dynamics for Ordered Quantum Magnets*, Submitted, [[arXiv:2508.21142](https://arxiv.org/abs/2508.21142)].
+* D. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315)
+
+* H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A. M. Läuchli, and C. D. Batista, *Nonperturbative Semiclassical Spin Dynamics for Ordered Quantum Magnets*, Submitted, [[arXiv:2508.21142](https://arxiv.org/abs/2508.21142)]
 
 # Applications
 
@@ -49,21 +51,21 @@ _**Add your paper here!** There will be an "Edit" button on the top-right once y
 
 **2021**
 
-* X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)].
+* X. Bai, S.-S. Zhang, Z. Dun, H. Zhang, Q. Huang, H. Zhou, M. B. Stone, A. I. Kolesnikov, F. Ye, C. D. Batista, M. Mourigal, *Hybridized quadrupolar excitations in the spin-anisotropic frustrated magnet FeI2*, Nature Physics **17**, 467 (2021) [[arXiv:2004.05623](https://arxiv.org/abs/2004.05623)]
 
 **2022**
 
 * M. Lee, R. Schoenemann, H. Zhang, D. Dahlbom, T.-H. Jang, S.-H. Do, A. D. Christianson, S.-W. Cheong, J.-H. Park, E. Brosha, M. Jaime, K. Barros, C. D. Batista, V. S. Zapf, *Field-induced spin level crossings within a quasi-XY antiferromagnetic state in Ba2FeSi2O7*,
-Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)].
+Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2210.14323)]
 
 **2023**
 
-* H. Zhang, Z. Wang, D. Dahlbom, K. Barros, C. D. Batista, *CP2 Skyrmions and Skyrmion Crystals in Realistic Quantum Magnets*, Nature Communications **14**, 3626 (2023)[[arXiv:2203.15248](https://arxiv.org/abs/2203.15248)].
+* H. Zhang, Z. Wang, D. Dahlbom, K. Barros, C. D. Batista, *CP2 Skyrmions and Skyrmion Crystals in Realistic Quantum Magnets*, Nature Communications **14**, 3626 (2023)[[arXiv:2203.15248](https://arxiv.org/abs/2203.15248)]
 
 * S.-H. Do, H. Zhang, D. A. Dahlbom, T. J. Williams, V. Ovidiu Garlea, T. Hong, T.-H. Jang, S.-W. Cheong, J.-H. Park, K. Barros, C. D. Batista, A. D. Christianson, *Understanding temperature-dependent SU(3) spin dynamics in the S=1 antiferromagnet Ba2FeSi2O7*,
-   npj Quantum Materials **8**, 5 (2023) [[arXiv:2205.11770](https://arxiv.org/abs/2205.11770)].
+   npj Quantum Materials **8**, 5 (2023) [[arXiv:2205.11770](https://arxiv.org/abs/2205.11770)]
 
-* X. Bai, S.-S. Zhang, H. Zhang, Z. L. Dun, W. A. Phelan, V. O. Garlea, M. Mourigal, C. D. Batista, *Instabilities of heavy magnons in an anisotropic magnet*, Nature Communications **14**, 4199 (2023) [[arXiv:2107.05694](https://arxiv.org/abs/2107.05694)]. 
+* X. Bai, S.-S. Zhang, H. Zhang, Z. L. Dun, W. A. Phelan, V. O. Garlea, M. Mourigal, C. D. Batista, *Instabilities of heavy magnons in an anisotropic magnet*, Nature Communications **14**, 4199 (2023) [[arXiv:2107.05694](https://arxiv.org/abs/2107.05694)]
 
 * C. Kim, S. Kim, P. Park, T. Kim, J. Jeong, S. Ohira-Kawamura, N. Murai, K. Nakajima, A. L. Chernyshev, M. Mourigal, S.-J. Kim, J.-G. Park, *Bond-dependent anisotropy and magnon breakdown in cobalt Kitaev triangular antiferromagnet*, Nature Physics **19** (11), 1624-1629 (2023) [[arXiv:2304.13236]](https://arxiv.org/abs/2304.13236)
 
@@ -77,7 +79,7 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * H. Zhang, S.-Z. Lin, *Multipolar Skyrmion Crystals in Non-Kramers Doublet Systems*, Phys. Rev. Lett. **133**, 196702 (2024) [[arXiv:2404.14404]](https://arxiv.org/abs/2404.14404)
 
-* J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, *Cubic Double Perovskites Host Noncoplanar Spin Textures*, npj Quantum Materials **9** (1), 48 (2024). [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)].
+* J. A. M. Paddison, H. Zhang, J. Yan, M. J. Cliffe, S.-H. Do, S. Gao, M. B. Stone, D. Dahlbom, K. Barros, C. D. Batista, and A. D. Christianson, *Cubic Double Perovskites Host Noncoplanar Spin Textures*, npj Quantum Materials **9** (1), 48 (2024). [[arXiv:2301.11395](https://arxiv.org/abs/2301.11395)]
 
 * W. Na, P. Park, S. Oh, J. Kim, A. Scheie, D. A. Tennant, H. C. Lee, J.-G. Park and H. Cheong, *Direct Observation and Analysis of Low-Energy Magnons with Raman Spectroscopy in Atomically Thin NiPS3*, ACS Nano **18** (31), 20482-20492 (2024) [[arxiv:2407.20480]](https://arxiv.org/abs/2407.20480)
 
@@ -86,8 +88,6 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * P. Park, E. A. Ghioldi, A. F. May, J. A. Kolopus, A. A. Podlesnyak, J. A. M. Paddison, C. D. Batista, A. E. Trumper, L. O. Manuel, M. B. Stone, G. B. Halász and A. D. Christianson, *Anomalous continuum scattering and higher-order van Hove singularity in the strongly anisotropic S = 1/2 triangular lattice antiferromagnet*, Nature Communications **15**, 7264 (2024) [[arXiv:2403.03210]](https://arxiv.org/abs/2403.03210)
 
 * P. S. Cornaglia, L. M. Chinellato and C. D. Batista, *Quasicrystalline chiral soliton lattices in a Fibonacci helimagnet*, Physical Review B **110**, 054430 (2024) [[arXiv:2404.13810]](https://arxiv.org/abs/2404.13810)
-
-* D. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315)
 
 **2025**
 
