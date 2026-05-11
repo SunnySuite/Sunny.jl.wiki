@@ -35,12 +35,13 @@ These methodology papers underly the advanced features of Sunny:
 * D. Dahlbom, C. Miles, H. Zhang, C. D. Batista, K. Barros, *Langevin dynamics of generalized spins as SU(N) coherent states*,
 Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)].
 
-* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, *Renormalized Classical Theory of Quantum Magnets*, Submitted, [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)].
+* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, *Renormalized Classical Theory of Quantum Magnets*, Phys. Rev. B **112**, 134432 (2025) [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)].
 
 * D. Dahlbom, D. Brooks, M. S. Wilson, S. Chi, A. I. Kolesnikov, M. B. Stone, H. Cao, Y.-W. Li, K. Barros, M. Mourigal, C.D. Batista, X. Bai, *Quantum to classical crossover in generalized spin systems -- the temperature-dependent spin dynamics of FeI2*, Phys. Rev. B **109**, 014427 [[arXiv:2310.19905](https://doi.org/10.48550/arXiv.2310.19905)].
 
 * H. Lane, H. Zhang, D. Dahlbom, S. Quinn, R. D. Somma, M. Martin, C. D. Batista, K. Barros, *Kernel Polynomial Method for Linear Spin Wave Theory*, SciPost Phys. **17**, 145 (2024) [[arXiv:2312.08349](https://arxiv.org/abs/2312.08349)].
 
+* H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A. M. Läuchli, and C. D. Batista, *Nonperturbative Semiclassical Spin Dynamics for Ordered Quantum Magnets*, Submitted, [[arXiv:2508.21142](https://arxiv.org/abs/2508.21142)].
 
 # Applications
 
