@@ -113,6 +113,6 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 * C. Kim, S. Nallapati, E. A. Ghioldi, L. Chen, A. I. Kolesnikov, H. Zhou, S. -S. Zhang, C. D. Batista, M. Mourigal, *Spin dynamics of the spin-1 triangular lattice Heisenberg antiferromagnet K2Ni(SeO3)2*, [[arXiv:2602.24212]](https://arxiv.org/abs/2602.24212)
 
-**Google Scholar Citations**
+**All Sunny Citations**
 
 https://scholar.google.com/scholar?cites=12257676654042360066
