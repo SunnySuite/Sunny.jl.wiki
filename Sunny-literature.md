@@ -26,24 +26,22 @@ title = {Sunny.jl: A Julia Package for Spin Dynamics}, journal = {Journal of Ope
 
 # Methods
 
-These papers describe methodologies underlying advanced features of Sunny:
+* H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)] (**SU(N) formalism**)
 
-* H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)]
-
-* D. Dahlbom, H. Zhang, C. Miles, X. Bai, C. D. Batista, K. Barros, *Geometric integration of classical spin dynamics via a mean-field Schrödinger equation*, Phys. Rev. B **106**, 054423 (2022) [[arXiv:2204.07563](https://arxiv.org/abs/2204.07563)]
+* D. Dahlbom, H. Zhang, C. Miles, X. Bai, C. D. Batista, K. Barros, *Geometric integration of classical spin dynamics via a mean-field Schrödinger equation*, Phys. Rev. B **106**, 054423 (2022) [[arXiv:2204.07563](https://arxiv.org/abs/2204.07563)] (**Practical SU(N) dynamics**)
 
 * D. Dahlbom, C. Miles, H. Zhang, C. D. Batista, K. Barros, *Langevin dynamics of generalized spins as SU(N) coherent states*,
-Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)]
+Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/2209.01265)] (**SU(N) dynamics with thermostat**)
 
-* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, *Renormalized Classical Theory of Quantum Magnets*, Phys. Rev. B **112**, 134432 (2025) [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)]
+* D. Dahlbom, H. Zhang, Z. Laraib, D. M. Pajerowski, K. Barros, C. D. Batista, *Renormalized Classical Theory of Quantum Magnets*, Phys. Rev. B **112**, 134432 (2025) [[arXiv:2304.03874](https://arxiv.org/abs/2304.03874)] (**Coupling renormalization in dipole mode**)
 
-* D. Dahlbom, D. Brooks, M. S. Wilson, S. Chi, A. I. Kolesnikov, M. B. Stone, H. Cao, Y.-W. Li, K. Barros, M. Mourigal, C.D. Batista, X. Bai, *Quantum to classical crossover in generalized spin systems -- the temperature-dependent spin dynamics of FeI2*, Phys. Rev. B **109**, 014427 (2024) [[arXiv:2310.19905](https://doi.org/10.48550/arXiv.2310.19905)]
+* D. Dahlbom, D. Brooks, M. S. Wilson, S. Chi, A. I. Kolesnikov, M. B. Stone, H. Cao, Y.-W. Li, K. Barros, M. Mourigal, C.D. Batista, X. Bai, *Quantum to classical crossover in generalized spin systems -- the temperature-dependent spin dynamics of FeI2*, Phys. Rev. B **109**, 014427 (2024) [[arXiv:2310.19905](https://doi.org/10.48550/arXiv.2310.19905)] (**Empirical ket rescaling**)
 
-* H. Lane, H. Zhang, D. Dahlbom, S. Quinn, R. D. Somma, M. Martin, C. D. Batista, K. Barros, *Kernel Polynomial Method for Linear Spin Wave Theory*, SciPost Phys. **17**, 145 (2024) [[arXiv:2312.08349](https://arxiv.org/abs/2312.08349)]
+* H. Lane, H. Zhang, D. Dahlbom, S. Quinn, R. D. Somma, M. Martin, C. D. Batista, K. Barros, *Kernel Polynomial Method for Linear Spin Wave Theory*, SciPost Phys. **17**, 145 (2024) [[arXiv:2312.08349](https://arxiv.org/abs/2312.08349)] (**SpinWaveTheoryKPM solver**)
 
-* D. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315)
+* D. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315) (**EntangledSystem solver**)
 
-* H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A. M. Läuchli, C. D. Batista, *Nonperturbative Semiclassical Spin Dynamics for Ordered Quantum Magnets*, Submitted, [[arXiv:2508.21142](https://arxiv.org/abs/2508.21142)]
+* H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A. M. Läuchli, C. D. Batista, *Nonperturbative Semiclassical Spin Dynamics for Ordered Quantum Magnets*, Submitted, [[arXiv:2508.21142](https://arxiv.org/abs/2508.21142)] (**Two-magnon bound states** in [Hao's Sunny fork](https://github.com/Hao-Phys/Sunny.jl/tree/non-perturbative2))
 
 # Applications
 
@@ -114,3 +112,7 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 * C. Kim and M. Mourigal, *Semiclassical Routes to the α-RuCl3 Scattering Continuum via Model Meta-Analysis*, [[arXiv:2602.10190]](https://arxiv.org/abs/2602.10190)
 
 * C. Kim, S. Nallapati, E. A. Ghioldi, L. Chen, A. I. Kolesnikov, H. Zhou, S. -S. Zhang, C. D. Batista, M. Mourigal, *Spin dynamics of the spin-1 triangular lattice Heisenberg antiferromagnet K2Ni(SeO3)2*, [[arXiv:2602.24212]](https://arxiv.org/abs/2602.24212)
+
+**Google Scholar Citations**
+
+https://scholar.google.com/scholar?cites=12257676654042360066
