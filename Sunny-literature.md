@@ -26,7 +26,7 @@ title = {Sunny.jl: A Julia Package for Spin Dynamics}, journal = {Journal of Ope
 
 # Methods
 
-These methodology papers underly the advanced features of Sunny:
+These papers describe methodologies underlying advanced features of Sunny:
 
 * H. Zhang, C. D. Batista, *Classical spin dynamics based on SU(N) coherent states*, Phys. Rev. B **104**, 104409 (2021) [[arXiv:2106.14125](https://arxiv.org/abs/2106.14125)]
 
@@ -43,7 +43,7 @@ Phys. Rev. B **106**, 235154 (2022) [[arXiv:2209.01265](https://arxiv.org/abs/22
 
 * D. Dahlbom, J. Thomas, S. Johnston, K. Barros, C. D. Batista, *Classical dynamics of the antiferromagnetic Heisenberg spin ladder*, Physical Review B **110**, 104403 (2024) [[arXiv:2405.16315]](https://arxiv.org/abs/2405.16315)
 
-* H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A. M. Läuchli, and C. D. Batista, *Nonperturbative Semiclassical Spin Dynamics for Ordered Quantum Magnets*, Submitted, [[arXiv:2508.21142](https://arxiv.org/abs/2508.21142)]
+* H. Zhang, T. Huang, A. O. Scheie, M. Zhu, T. Xie, N. Murai, S. Ohira-Kawamura, A. Zheludev, A. M. Läuchli, C. D. Batista, *Nonperturbative Semiclassical Spin Dynamics for Ordered Quantum Magnets*, Submitted, [[arXiv:2508.21142](https://arxiv.org/abs/2508.21142)]
 
 # Applications
 
