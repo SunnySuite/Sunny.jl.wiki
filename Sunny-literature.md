@@ -115,4 +115,4 @@ Phys. Rev. B **107**, 144427 (2022)  [[arXiv:2210.14323](https://arxiv.org/abs/2
 
 **All Sunny Citations**
 
-https://scholar.google.com/scholar?cites=12257676654042360066
+https://scholar.google.com/scholar?hl=en&as_sdt=5,32&sciodt=0,32&cites=12257676654042360066&scipsc=&q=&scisbd=1
