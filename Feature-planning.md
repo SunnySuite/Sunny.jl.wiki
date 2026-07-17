@@ -9,7 +9,6 @@
 * Different _N_ per site
 * Phonon-magnon coupling
 * Group irreps of bands
-* Berry curvature of magnons
 * Other observables (RIXS, EPR, Raman)
 
 ---
@@ -17,6 +16,7 @@
 **Contributed tutorials**
 
 * Crystal field, visualization
+* Berry curvature of magnons
 
 ---
 
