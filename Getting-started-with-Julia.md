@@ -16,7 +16,7 @@ Now you can execute the `julia` command from a terminal (or a Windows start-menu
   (_)     | (_) (_)    |
    _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
   | | | | | | |/ _` |  |
-  | | |_| | | | (_| |  |  Version 1.12.2 (2025-11-20)
+  | | |_| | | | (_| |  |  Version 1.13.0 (2026-09-09)
  _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org release
 |__/                   |
 
@@ -68,7 +68,7 @@ You may be familiar with package managers like `pip` and `anaconda` for Python. 
 At the Julia prompt, press the key `]` to enter the "package" mode:
 
 ```
-(@v1.12) pkg> 
+(@v1.13) pkg> 
 ```
 
 New packages can be added with the `add` command. To install Sunny, use:
