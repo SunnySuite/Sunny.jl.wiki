@@ -54,16 +54,11 @@ dev MakieCore GLMakie WGLMakie
 
 ### Adding coauthors to commits
 
-It is possible to add co-authors to a Github PR by adding a trailing line to the squashed commit message. Figuring out the precise line to add is tricky. [This blog post](https://hynek.me/til/easier-crediting-contributors-github/) provides a script, which you might call gcoauthored:
+It is possible to add co-authors to a Github PR by adding a trailing line to the squashed commit message. The correct line can be generated with the [`gh-co-author`](https://github.com/kludex/gh-co-author) extension to the `gh` command-line tool. Example usage:
+
 ```
-#!/bin/bash
-
-account=$1
-data=$(curl -s https://api.github.com/users/$account)
-id=$(echo $data | jq .id)
-name=$(echo $data | jq --raw-output '.name // .login')
-
-printf "Co-authored-by: %s <%d+%s@users.noreply.github.com>\n" "$name" $id $account
+ 1:31PM [~] gh co-author Lazersmoke
+Co-authored-by: Sam Quinn <2996388+Lazersmoke@users.noreply.github.com>
 ```
 
 Or copy-paste from here:
